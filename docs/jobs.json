@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-11-28T21:59+00:00",
- "fonti_lette": 73,
+ "aggiornato": "2026-11-29T14:53+00:00",
+ "fonti_lette": 72,
  "fonti_totali": 83,
  "aziende_lette": [
   "Abnormal Security",
@@ -11,8 +11,9 @@
   "Anthropic",
   "Asana",
   "CarTrawler",
-  "Circle",
+  "Cisco",
   "Coinbase",
+  "CrowdStrike",
   "Databricks",
   "Datadog",
   "DocuSign",
@@ -20,7 +21,6 @@
   "Dun & Bradstreet",
   "Elastic",
   "Ericsson",
-  "FIS",
   "Fenergo",
   "Fiserv",
   "Flipdish",
@@ -28,7 +28,6 @@
   "GitLab",
   "Gong",
   "Google",
-  "Guidewire Software",
   "HubSpot",
   "Huntress",
   "IBM",
@@ -45,16 +44,15 @@
   "Okta",
   "OpenAI",
   "Oracle",
-  "PayPal",
   "Payoneer",
   "Pinterest",
   "Pipedrive",
   "Qualtrics",
+  "Red Hat",
   "Rippling",
   "ServiceNow",
   "Sitecore",
   "Snowflake",
-  "Sprinklr",
   "Squarespace",
   "Stripe",
   "SumUp",
@@ -73,21 +71,23 @@
   "Wix",
   "Wiz",
   "Workhuman",
+  "Workvivo / Zoom",
   "X (ex Twitter)",
   "Zendesk",
   "ZoomInfo"
  ],
  "problemi": [
-  "Cisco: errore lettura (JSONDecodeError)",
-  "CrowdStrike: errore lettura (JSONDecodeError)",
+  "Circle: errore lettura (JSONDecodeError)",
   "Etsy: errore lettura (JSONDecodeError)",
+  "FIS: errore lettura (JSONDecodeError)",
+  "Guidewire Software: errore lettura (JSONDecodeError)",
   "Hewlett Packard Enterprise: errore lettura (JSONDecodeError)",
   "LetsGetChecked: errore lettura (JSONDecodeError)",
+  "PayPal: errore lettura (JSONDecodeError)",
   "Proofpoint: errore lettura (JSONDecodeError)",
-  "Red Hat: errore lettura (JSONDecodeError)",
   "Salesforce: errore lettura (JSONDecodeError)",
-  "Workday: errore lettura (JSONDecodeError)",
-  "Workvivo / Zoom: errore lettura (JSONDecodeError)"
+  "Sprinklr: errore lettura (JSONDecodeError)",
+  "Workday: errore lettura (JSONDecodeError)"
  ],
  "pesi": {
   "base": 1,
@@ -345,12 +345,6 @@
    "azienda": "HubSpot",
    "titolo": "Account Executive, Small Business - Nordics (English Speaking)",
    "motivo": "Nordiche",
-   "url": "https://www.hubspot.com/careers/jobs/5986374?gh_jid=5986374"
-  },
-  {
-   "azienda": "HubSpot",
-   "titolo": "Account Executive, Small Business - Nordics (English Speaking)",
-   "motivo": "Nordiche",
    "url": "https://www.hubspot.com/careers/jobs/7292163?gh_jid=7292163"
   },
   {
@@ -358,6 +352,12 @@
    "titolo": "Account Executive, Small Business - Nordics (English Speaking)",
    "motivo": "Nordiche",
    "url": "https://www.hubspot.com/careers/jobs/7292159?gh_jid=7292159"
+  },
+  {
+   "azienda": "HubSpot",
+   "titolo": "Account Executive, Small Business - Nordics (English Speaking)",
+   "motivo": "Nordiche",
+   "url": "https://www.hubspot.com/careers/jobs/5986374?gh_jid=5986374"
   },
   {
    "azienda": "HubSpot",
@@ -447,13 +447,13 @@
    "azienda": "HubSpot",
    "titolo": "Account Executive, Small Business - Nordics & Benelux (English Speaking)",
    "motivo": "Olandese",
-   "url": "https://www.hubspot.com/careers/jobs/5986964?gh_jid=5986964"
+   "url": "https://www.hubspot.com/careers/jobs/5986965?gh_jid=5986965"
   },
   {
    "azienda": "HubSpot",
    "titolo": "Account Executive, Small Business - Nordics & Benelux (English Speaking)",
    "motivo": "Olandese",
-   "url": "https://www.hubspot.com/careers/jobs/5986965?gh_jid=5986965"
+   "url": "https://www.hubspot.com/careers/jobs/5986964?gh_jid=5986964"
   },
   {
    "azienda": "HubSpot",
@@ -484,12 +484,6 @@
    "titolo": "Account Executive, Commercial (Dutch)",
    "motivo": "Olandese",
    "url": "https://job-boards.greenhouse.io/intercom/jobs/8412082"
-  },
-  {
-   "azienda": "Microsoft",
-   "titolo": "Digital Account Executive - Dutch Market",
-   "motivo": "Olandese",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557006265"
   },
   {
    "azienda": "MongoDB",
@@ -1228,7 +1222,7 @@
    "azienda": "Fiserv",
    "titolo": "Inside Sales Executive",
    "luogo": "Dublin",
-   "url": "https://careers.fiserv.com/us/en/job/R-10407270",
+   "url": "https://careers.fiserv.com/us/en/job/R-10407269",
    "descrizione": "Take on the role of Inside Sales Executive and help drive new sales opportunities by building trusted client relationships and guiding businesses through modern payments solutions. Manage the sales process from outreach to deal closure, requiring strong consultative skills and a proactive approach. Ideal for candidates with experience in sales or client-facing roles.",
    "italiano": false,
    "altre_lingue": [],
@@ -1631,6 +1625,21 @@
    "prima_vista": ""
   },
   {
+   "id": "Cisco|Portfolio Account Executive - Ireland|Dublin + altre sedi (3 Locations)",
+   "azienda": "Cisco",
+   "titolo": "Portfolio Account Executive - Ireland",
+   "luogo": "Dublin + altre sedi (3 Locations)",
+   "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Dublin-Ireland/Portfolio-Account-Executive---Ireland_2028264-1",
+   "descrizione": "",
+   "italiano": false,
+   "altre_lingue": [],
+   "stelle": 2,
+   "motivi": [
+    "Account Executive (+1)"
+   ],
+   "prima_vista": ""
+  },
+  {
    "id": "ServiceNow|Sr Commercial Solution Sales Executive, Employee Experience|Dublin ie",
    "azienda": "ServiceNow",
    "titolo": "Sr Commercial Solution Sales Executive, Employee Experience",
@@ -1677,22 +1686,6 @@
     "AE senior/enterprise (-1)"
    ],
    "prima_vista": "2026-10-28"
-  },
-  {
-   "id": "PayPal|Senior Account Executive - SMB Outbound|Dublin, County Dublin, Ireland",
-   "azienda": "PayPal",
-   "titolo": "Senior Account Executive - SMB Outbound",
-   "luogo": "Dublin, County Dublin, Ireland",
-   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Dublin-County-Dublin-Ireland/Senior-Account-Executive---SMB-Outbound_R0137533-1",
-   "descrizione": "",
-   "italiano": false,
-   "altre_lingue": [],
-   "stelle": 1,
-   "motivi": [
-    "Account Executive (+1)",
-    "AE senior/enterprise (-1)"
-   ],
-   "prima_vista": ""
   },
   {
    "id": "Zendesk|Senior Commercial Account Executive|Dublin + altre sedi (2 Locations)",
