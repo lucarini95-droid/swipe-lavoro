@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-11-29T14:53+00:00",
- "fonti_lette": 72,
+ "aggiornato": "2026-11-29T21:59+00:00",
+ "fonti_lette": 66,
  "fonti_totali": 83,
  "aziende_lette": [
   "Abnormal Security",
@@ -11,9 +11,7 @@
   "Anthropic",
   "Asana",
   "CarTrawler",
-  "Cisco",
   "Coinbase",
-  "CrowdStrike",
   "Databricks",
   "Datadog",
   "DocuSign",
@@ -35,7 +33,6 @@
   "Klaviyo",
   "LearnUpon",
   "Lightspeed",
-  "Mastercard Tech Hub",
   "Mews",
   "Microsoft",
   "MongoDB",
@@ -48,7 +45,6 @@
   "Pinterest",
   "Pipedrive",
   "Qualtrics",
-  "Red Hat",
   "Rippling",
   "ServiceNow",
   "Sitecore",
@@ -71,23 +67,27 @@
   "Wix",
   "Wiz",
   "Workhuman",
-  "Workvivo / Zoom",
   "X (ex Twitter)",
-  "Zendesk",
   "ZoomInfo"
  ],
  "problemi": [
   "Circle: errore lettura (JSONDecodeError)",
+  "Cisco: errore lettura (JSONDecodeError)",
+  "CrowdStrike: errore lettura (JSONDecodeError)",
   "Etsy: errore lettura (JSONDecodeError)",
   "FIS: errore lettura (JSONDecodeError)",
   "Guidewire Software: errore lettura (JSONDecodeError)",
   "Hewlett Packard Enterprise: errore lettura (JSONDecodeError)",
   "LetsGetChecked: errore lettura (JSONDecodeError)",
+  "Mastercard Tech Hub: errore lettura (JSONDecodeError)",
   "PayPal: errore lettura (JSONDecodeError)",
   "Proofpoint: errore lettura (JSONDecodeError)",
+  "Red Hat: errore lettura (JSONDecodeError)",
   "Salesforce: errore lettura (JSONDecodeError)",
   "Sprinklr: errore lettura (JSONDecodeError)",
-  "Workday: errore lettura (JSONDecodeError)"
+  "Workday: errore lettura (JSONDecodeError)",
+  "Workvivo / Zoom: errore lettura (JSONDecodeError)",
+  "Zendesk: errore lettura (JSONDecodeError)"
  ],
  "pesi": {
   "base": 1,
@@ -345,6 +345,12 @@
    "azienda": "HubSpot",
    "titolo": "Account Executive, Small Business - Nordics (English Speaking)",
    "motivo": "Nordiche",
+   "url": "https://www.hubspot.com/careers/jobs/5986374?gh_jid=5986374"
+  },
+  {
+   "azienda": "HubSpot",
+   "titolo": "Account Executive, Small Business - Nordics (English Speaking)",
+   "motivo": "Nordiche",
    "url": "https://www.hubspot.com/careers/jobs/7292163?gh_jid=7292163"
   },
   {
@@ -352,12 +358,6 @@
    "titolo": "Account Executive, Small Business - Nordics (English Speaking)",
    "motivo": "Nordiche",
    "url": "https://www.hubspot.com/careers/jobs/7292159?gh_jid=7292159"
-  },
-  {
-   "azienda": "HubSpot",
-   "titolo": "Account Executive, Small Business - Nordics (English Speaking)",
-   "motivo": "Nordiche",
-   "url": "https://www.hubspot.com/careers/jobs/5986374?gh_jid=5986374"
   },
   {
    "azienda": "HubSpot",
@@ -414,12 +414,6 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8419418"
   },
   {
-   "azienda": "Zendesk",
-   "titolo": "SMB Account Executive (New Business) - Nordics",
-   "motivo": "Nordiche",
-   "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Dublin-Ireland/New-Business-Account-Executive_R35943"
-  },
-  {
    "azienda": "Abnormal Security",
    "titolo": "Sales Development Representative, Dutch Speaking",
    "motivo": "Olandese",
@@ -447,13 +441,13 @@
    "azienda": "HubSpot",
    "titolo": "Account Executive, Small Business - Nordics & Benelux (English Speaking)",
    "motivo": "Olandese",
-   "url": "https://www.hubspot.com/careers/jobs/5986965?gh_jid=5986965"
+   "url": "https://www.hubspot.com/careers/jobs/5986964?gh_jid=5986964"
   },
   {
    "azienda": "HubSpot",
    "titolo": "Account Executive, Small Business - Nordics & Benelux (English Speaking)",
    "motivo": "Olandese",
-   "url": "https://www.hubspot.com/careers/jobs/5986964?gh_jid=5986964"
+   "url": "https://www.hubspot.com/careers/jobs/5986965?gh_jid=5986965"
   },
   {
    "azienda": "HubSpot",
@@ -924,18 +918,6 @@
    "url": "https://jobs.ashbyhq.com/vanta/7e8b02ec-cf23-41de-87c7-3910459f34a2"
   },
   {
-   "azienda": "Zendesk",
-   "titolo": "SMB Account Executive, UKI",
-   "motivo": "mercato UK/Irlanda",
-   "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/London-United-Kingdom/New-Business-Account-Executive_R35938"
-  },
-  {
-   "azienda": "Zendesk",
-   "titolo": "Senior Commercial Account Executive, UKI",
-   "motivo": "mercato UK/Irlanda",
-   "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Dublin-Ireland/Senior-Commercial-Account-Executive--UKI---New-Business_R35408"
-  },
-  {
    "azienda": "HubSpot",
    "titolo": "Business Development Representative - Growth regions (English speaker)",
    "motivo": "mercato solo inglese",
@@ -1222,7 +1204,7 @@
    "azienda": "Fiserv",
    "titolo": "Inside Sales Executive",
    "luogo": "Dublin",
-   "url": "https://careers.fiserv.com/us/en/job/R-10407269",
+   "url": "https://careers.fiserv.com/us/en/job/R-10407270",
    "descrizione": "Take on the role of Inside Sales Executive and help drive new sales opportunities by building trusted client relationships and guiding businesses through modern payments solutions. Manage the sales process from outreach to deal closure, requiring strong consultative skills and a proactive approach. Ideal for candidates with experience in sales or client-facing roles.",
    "italiano": false,
    "altre_lingue": [],
@@ -1625,21 +1607,6 @@
    "prima_vista": ""
   },
   {
-   "id": "Cisco|Portfolio Account Executive - Ireland|Dublin + altre sedi (3 Locations)",
-   "azienda": "Cisco",
-   "titolo": "Portfolio Account Executive - Ireland",
-   "luogo": "Dublin + altre sedi (3 Locations)",
-   "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Dublin-Ireland/Portfolio-Account-Executive---Ireland_2028264-1",
-   "descrizione": "",
-   "italiano": false,
-   "altre_lingue": [],
-   "stelle": 2,
-   "motivi": [
-    "Account Executive (+1)"
-   ],
-   "prima_vista": ""
-  },
-  {
    "id": "ServiceNow|Sr Commercial Solution Sales Executive, Employee Experience|Dublin ie",
    "azienda": "ServiceNow",
    "titolo": "Sr Commercial Solution Sales Executive, Employee Experience",
@@ -1686,38 +1653,6 @@
     "AE senior/enterprise (-1)"
    ],
    "prima_vista": "2026-10-28"
-  },
-  {
-   "id": "Zendesk|Senior Commercial Account Executive|Dublin + altre sedi (2 Locations)",
-   "azienda": "Zendesk",
-   "titolo": "Senior Commercial Account Executive",
-   "luogo": "Dublin + altre sedi (2 Locations)",
-   "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/London-United-Kingdom/Senior-Commercial-Account-Executive_R35644",
-   "descrizione": "",
-   "italiano": false,
-   "altre_lingue": [],
-   "stelle": 1,
-   "motivi": [
-    "Account Executive (+1)",
-    "AE senior/enterprise (-1)"
-   ],
-   "prima_vista": ""
-  },
-  {
-   "id": "Zendesk|Senior SMB Account Executive|Dublin + altre sedi (3 Locations)",
-   "azienda": "Zendesk",
-   "titolo": "Senior SMB Account Executive",
-   "luogo": "Dublin + altre sedi (3 Locations)",
-   "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Remote-Germany/Senior-SMB-Account-Executive_R35742",
-   "descrizione": "",
-   "italiano": false,
-   "altre_lingue": [],
-   "stelle": 1,
-   "motivi": [
-    "Account Executive (+1)",
-    "AE senior/enterprise (-1)"
-   ],
-   "prima_vista": ""
   }
  ]
 }
