@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-11-29T21:59+00:00",
- "fonti_lette": 66,
+ "aggiornato": "2026-11-30T18:02+00:00",
+ "fonti_lette": 69,
  "fonti_totali": 83,
  "aziende_lette": [
   "Abnormal Security",
@@ -44,6 +44,7 @@
   "Payoneer",
   "Pinterest",
   "Pipedrive",
+  "Proofpoint",
   "Qualtrics",
   "Rippling",
   "ServiceNow",
@@ -66,7 +67,9 @@
   "Wayflyer",
   "Wix",
   "Wiz",
+  "Workday",
   "Workhuman",
+  "Workvivo / Zoom",
   "X (ex Twitter)",
   "ZoomInfo"
  ],
@@ -81,12 +84,9 @@
   "LetsGetChecked: errore lettura (JSONDecodeError)",
   "Mastercard Tech Hub: errore lettura (JSONDecodeError)",
   "PayPal: errore lettura (JSONDecodeError)",
-  "Proofpoint: errore lettura (JSONDecodeError)",
   "Red Hat: errore lettura (JSONDecodeError)",
   "Salesforce: errore lettura (JSONDecodeError)",
   "Sprinklr: errore lettura (JSONDecodeError)",
-  "Workday: errore lettura (JSONDecodeError)",
-  "Workvivo / Zoom: errore lettura (JSONDecodeError)",
   "Zendesk: errore lettura (JSONDecodeError)"
  ],
  "pesi": {
@@ -138,12 +138,6 @@
    "url": "https://www.google.com/about/careers/applications/jobs/results/101890478001005254"
   },
   {
-   "azienda": "Klaviyo",
-   "titolo": "Account Executive, SMB - Eastern Europe (Polish)",
-   "motivo": "CEE/Est",
-   "url": "https://www.klaviyo.com/careers/jobs/8177509003?gh_jid=8177509003"
-  },
-  {
    "azienda": "Notion",
    "titolo": "Business Development Representative, CEE",
    "motivo": "CEE/Est",
@@ -184,6 +178,12 @@
    "titolo": "Senior Account Executive, Mid Market - Israeli Market",
    "motivo": "Ebraico (nel testo)",
    "url": "https://www.hubspot.com/careers/jobs/5986360?gh_jid=5986360"
+  },
+  {
+   "azienda": "Datadog",
+   "titolo": "Commercial Account Executive - France",
+   "motivo": "Francese",
+   "url": "https://careers.datadoghq.com/detail/8418996/?gh_jid=8418996"
   },
   {
    "azienda": "Datadog",
@@ -414,6 +414,12 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8419418"
   },
   {
+   "azienda": "Workday",
+   "titolo": "Business Development Representative Nordics (Norwegian, Swedish or Danish)",
+   "motivo": "Nordiche",
+   "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/Ireland-Dublin/Corporate-Sales-Development-Nordics--Norwegian--Swedish---Dutch-_JR-0095228"
+  },
+  {
    "azienda": "Abnormal Security",
    "titolo": "Sales Development Representative, Dutch Speaking",
    "motivo": "Olandese",
@@ -454,12 +460,6 @@
    "titolo": "Account Executive, Small Business - Nordics and Benelux (English Speaking)",
    "motivo": "Olandese",
    "url": "https://www.hubspot.com/careers/jobs/5986963?gh_jid=5986963"
-  },
-  {
-   "azienda": "HubSpot",
-   "titolo": "Business Development Representative - Benelux/Nordics Markets English Speaking",
-   "motivo": "Olandese",
-   "url": "https://www.hubspot.com/careers/jobs/8038109?gh_jid=8038109"
   },
   {
    "azienda": "HubSpot",
@@ -607,12 +607,6 @@
   },
   {
    "azienda": "Stripe",
-   "titolo": "Account Executive, Platforms Hunter (Spanish fluency)",
-   "motivo": "Spagnolo",
-   "url": "https://stripe.com/jobs/search?gh_jid=8319459"
-  },
-  {
-   "azienda": "Stripe",
    "titolo": "Account Executive, SMB, Velocity Hunter, Spanish speaking",
    "motivo": "Spagnolo",
    "url": "https://stripe.com/jobs/search?gh_jid=8318707"
@@ -691,12 +685,6 @@
   },
   {
    "azienda": "HubSpot",
-   "titolo": "Senior Account Executive , Expansion -  DACH (Ireland Based)",
-   "motivo": "Tedesco",
-   "url": "https://www.hubspot.com/careers/jobs/8161433?gh_jid=8161433"
-  },
-  {
-   "azienda": "HubSpot",
    "titolo": "Small Business Account Executive DACH (German speaker)",
    "motivo": "Tedesco",
    "url": "https://www.hubspot.com/careers/jobs/5986990?gh_jid=5986990"
@@ -712,12 +700,6 @@
    "titolo": "Account Executive, Commercial (German)",
    "motivo": "Tedesco",
    "url": "https://job-boards.greenhouse.io/intercom/jobs/8366639"
-  },
-  {
-   "azienda": "Intercom",
-   "titolo": "Account Executive, Enterprise (German)",
-   "motivo": "Tedesco",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8211426"
   },
   {
    "azienda": "Intercom",
@@ -798,6 +780,18 @@
    "url": "https://jobs.ashbyhq.com/vanta/cb338edc-a332-4f01-ab3f-b3e45ade44ba"
   },
   {
+   "azienda": "Workday",
+   "titolo": "Business Development Representative | German | Dublin based",
+   "motivo": "Tedesco",
+   "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/Ireland-Dublin/Corporate-Sales-Development-DACH--Outbound-_JR-0095231"
+  },
+  {
+   "azienda": "DocuSign",
+   "titolo": "Enterprise Account Executive",
+   "motivo": "Tedesco (nel testo)",
+   "url": "https://careers.docusign.com/jobs/32840"
+  },
+  {
    "azienda": "Intercom",
    "titolo": "Sales Development Representative",
    "motivo": "Tedesco (nel testo)",
@@ -847,7 +841,7 @@
   },
   {
    "azienda": "HubSpot",
-   "titolo": "Business Development Representative - UKI",
+   "titolo": "Business Development Representative - English Speaking (UKI and Nordilux)",
    "motivo": "mercato UK/Irlanda",
    "url": "https://www.hubspot.com/careers/jobs/8038099?gh_jid=8038099"
   },
@@ -855,13 +849,13 @@
    "azienda": "HubSpot",
    "titolo": "Lead Account Executive, Corporate - UKI",
    "motivo": "mercato UK/Irlanda",
-   "url": "https://www.hubspot.com/careers/jobs/5986931?gh_jid=5986931"
+   "url": "https://www.hubspot.com/careers/jobs/5986932?gh_jid=5986932"
   },
   {
    "azienda": "HubSpot",
    "titolo": "Lead Account Executive, Corporate - UKI",
    "motivo": "mercato UK/Irlanda",
-   "url": "https://www.hubspot.com/careers/jobs/5986932?gh_jid=5986932"
+   "url": "https://www.hubspot.com/careers/jobs/5986931?gh_jid=5986931"
   },
   {
    "azienda": "HubSpot",
@@ -907,6 +901,12 @@
   },
   {
    "azienda": "Stripe",
+   "titolo": "Account Executive, Enterprise, Irish Market",
+   "motivo": "mercato UK/Irlanda",
+   "url": "https://stripe.com/jobs/search?gh_jid=8420599"
+  },
+  {
+   "azienda": "Stripe",
    "titolo": "Account Executive, UK Commercial Hunter",
    "motivo": "mercato UK/Irlanda",
    "url": "https://stripe.com/jobs/search?gh_jid=8130729"
@@ -918,10 +918,10 @@
    "url": "https://jobs.ashbyhq.com/vanta/7e8b02ec-cf23-41de-87c7-3910459f34a2"
   },
   {
-   "azienda": "HubSpot",
-   "titolo": "Business Development Representative - Growth regions (English speaker)",
-   "motivo": "mercato solo inglese",
-   "url": "https://www.hubspot.com/careers/jobs/8043166?gh_jid=8043166"
+   "azienda": "Workday",
+   "titolo": "Business Development Representative UKI",
+   "motivo": "mercato UK/Irlanda",
+   "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/Ireland-Dublin/Corporate-Sales-development-UKI--Outbound-_JR-0094228"
   },
   {
    "azienda": "MongoDB",
@@ -1260,21 +1260,6 @@
    "prima_vista": "2026-11-20"
   },
   {
-   "id": "ServiceNow|Business Development Representative|Dublin ie",
-   "azienda": "ServiceNow",
-   "titolo": "Business Development Representative",
-   "luogo": "Dublin ie",
-   "url": "https://jobs.smartrecruiters.com/servicenow/744000162740361",
-   "descrizione": "",
-   "italiano": false,
-   "altre_lingue": [],
-   "stelle": 2,
-   "motivi": [
-    "ruolo SDR/BDR (+1)"
-   ],
-   "prima_vista": "2026-11-20"
-  },
-  {
    "id": "Stripe|Account Executive, SaaS Platforms Grower|Dublin",
    "azienda": "Stripe",
    "titolo": "Account Executive, SaaS Platforms Grower",
@@ -1348,21 +1333,6 @@
    "stelle": 2,
    "motivi": [
     "Account Executive (+1)"
-   ],
-   "prima_vista": "2026-11-09"
-  },
-  {
-   "id": "Flipdish|Field SDR|Ireland - Dublin (Remote)",
-   "azienda": "Flipdish",
-   "titolo": "Field SDR",
-   "luogo": "Ireland - Dublin (Remote)",
-   "url": "https://job-boards.eu.greenhouse.io/flipdish/jobs/5029657101",
-   "descrizione": "At Flipdish, we’re turning the tables in favour of independent restaurant and takeaway owners by offering them powerful, simple-to-use tech solutions backed by real human support. Everything we do is designed to make running a restaurant satisfyingly simple in a world that’s anything but.\nAbout the role\nYou’ll join the Field Sales team working across the assigned Ireland territory, supporting Flipdish’s mission to make running a restaurant satisfyingly simple. You’ll partner closely with Field Sales Account Executives, Sales Leadership, and Marketing to generate qualified opportunities, build pipeline, and create strong handoffs that support long-term customer growth.\nSuccess in this role looks like building a healthy pipeline of qualified meetings, consistently converting outreach into booked opportunities, and being a trusted first point of contact for prospective customers in your…",
-   "italiano": false,
-   "altre_lingue": [],
-   "stelle": 2,
-   "motivi": [
-    "ruolo SDR/BDR (+1)"
    ],
    "prima_vista": "2026-11-09"
   },
