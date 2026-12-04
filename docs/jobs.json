@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-03T06:02+00:00",
- "fonti_lette": 66,
+ "aggiornato": "2026-12-04T08:42+00:00",
+ "fonti_lette": 70,
  "fonti_totali": 83,
  "aziende_lette": [
   "Abnormal Security",
@@ -19,6 +19,7 @@
   "Dun & Bradstreet",
   "Elastic",
   "Ericsson",
+  "FIS",
   "Fenergo",
   "Fiserv",
   "Flipdish",
@@ -26,6 +27,7 @@
   "GitLab",
   "Gong",
   "Google",
+  "Guidewire Software",
   "HubSpot",
   "Huntress",
   "IBM",
@@ -45,6 +47,7 @@
   "Pinterest",
   "Pipedrive",
   "Qualtrics",
+  "Red Hat",
   "Rippling",
   "ServiceNow",
   "Sitecore",
@@ -66,6 +69,7 @@
   "Wayflyer",
   "Wix",
   "Wiz",
+  "Workday",
   "Workhuman",
   "X (ex Twitter)",
   "ZoomInfo"
@@ -75,17 +79,13 @@
   "Cisco: errore lettura (JSONDecodeError)",
   "CrowdStrike: errore lettura (JSONDecodeError)",
   "Etsy: errore lettura (JSONDecodeError)",
-  "FIS: errore lettura (JSONDecodeError)",
-  "Guidewire Software: errore lettura (JSONDecodeError)",
   "Hewlett Packard Enterprise: errore lettura (JSONDecodeError)",
-  "LetsGetChecked: errore lettura (JSONDecodeError)",
+  "LetsGetChecked: errore lettura (ValueError)",
   "Mastercard Tech Hub: errore lettura (JSONDecodeError)",
   "PayPal: errore lettura (JSONDecodeError)",
   "Proofpoint: errore lettura (JSONDecodeError)",
-  "Red Hat: errore lettura (JSONDecodeError)",
   "Salesforce: errore lettura (JSONDecodeError)",
   "Sprinklr: errore lettura (JSONDecodeError)",
-  "Workday: errore lettura (JSONDecodeError)",
   "Workvivo / Zoom: errore lettura (JSONDecodeError)",
   "Zendesk: errore lettura (JSONDecodeError)"
  ],
@@ -108,16 +108,16 @@
    "url": "https://abnormal.ai/careers/jobs/8222101003?gh_jid=8222101003"
   },
   {
-   "azienda": "HubSpot",
-   "titolo": "Senior Account Executive, Mid Market - Middle East",
-   "motivo": "Arabo",
-   "url": "https://careers.hubspot.com/en/jobs/5986399?gh_jid=5986399"
-  },
-  {
    "azienda": "Intercom",
    "titolo": "Account Executive, Commercial (Arabic)",
    "motivo": "Arabo",
    "url": "https://job-boards.greenhouse.io/intercom/jobs/8412081"
+  },
+  {
+   "azienda": "Microsoft",
+   "titolo": "Digital Account Executive - UAE market (Arabic speaking)",
+   "motivo": "Arabo",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557111010"
   },
   {
    "azienda": "MongoDB",
@@ -180,10 +180,10 @@
    "url": "https://ats.rippling.com/rippling/jobs/15f46354-8c45-49f6-9bfe-0de78691b426"
   },
   {
-   "azienda": "HubSpot",
-   "titolo": "Senior Account Executive, Mid Market - Israeli Market",
-   "motivo": "Ebraico (nel testo)",
-   "url": "https://careers.hubspot.com/en/jobs/5986360?gh_jid=5986360"
+   "azienda": "Twilio",
+   "titolo": "New Business Account Executive (Hebrew speaker)",
+   "motivo": "Ebraico",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8394776"
   },
   {
    "azienda": "Datadog",
@@ -264,18 +264,6 @@
    "url": "https://ats.rippling.com/rippling/jobs/92e808aa-2f85-4729-b5d7-0a4552f43eb8"
   },
   {
-   "azienda": "ServiceNow",
-   "titolo": "Senior Commercial Growth AE French & Arabic",
-   "motivo": "Francese",
-   "url": "https://jobs.smartrecruiters.com/servicenow/744000155439049"
-  },
-  {
-   "azienda": "ServiceNow",
-   "titolo": "Senior Commercial Growth AE French Speaking",
-   "motivo": "Francese",
-   "url": "https://jobs.smartrecruiters.com/servicenow/744000159123339"
-  },
-  {
    "azienda": "Stripe",
    "titolo": "Account Executive - Funded Startups - French",
    "motivo": "Francese",
@@ -316,6 +304,12 @@
    "titolo": "Account Executive - French Speaking",
    "motivo": "Francese",
    "url": "https://job-boards.greenhouse.io/tines/jobs/6272374004"
+  },
+  {
+   "azienda": "Twilio",
+   "titolo": "New Business Account Executive (French speaker)",
+   "motivo": "Francese",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8394774"
   },
   {
    "azienda": "Vanta",
@@ -378,12 +372,6 @@
    "url": "https://ats.rippling.com/rippling/jobs/7531be73-bcb3-42b8-bcf7-28364718da07"
   },
   {
-   "azienda": "ServiceNow",
-   "titolo": "Senior Commercial Growth AE Nordic Speaking",
-   "motivo": "Nordiche",
-   "url": "https://jobs.smartrecruiters.com/servicenow/744000162455659"
-  },
-  {
    "azienda": "Stripe",
    "titolo": "Account Executive, Platforms (Nordic Region)",
    "motivo": "Nordiche",
@@ -394,6 +382,12 @@
    "titolo": "Sales Development Representative (Swedish Fluency)",
    "motivo": "Nordiche",
    "url": "https://stripe.com/jobs/search?gh_jid=8419418"
+  },
+  {
+   "azienda": "Workday",
+   "titolo": "Business Development Representative Nordics (Norwegian, Swedish or Danish)",
+   "motivo": "Nordiche",
+   "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/Ireland-Dublin/Corporate-Sales-Development-Nordics--Norwegian--Swedish---Dutch-_JR-0095228"
   },
   {
    "azienda": "Abnormal Security",
@@ -412,18 +406,6 @@
    "titolo": "Account Executive, Mid-Market Sales, Google Customer Solutions, Belgian Market (English, Dutch)",
    "motivo": "Olandese",
    "url": "https://www.google.com/about/careers/applications/jobs/results/140868843810497222"
-  },
-  {
-   "azienda": "HubSpot",
-   "titolo": "Lead Account Executive, Corporate - Benelux",
-   "motivo": "Olandese",
-   "url": "https://careers.hubspot.com/en/jobs/5986326?gh_jid=5986326"
-  },
-  {
-   "azienda": "HubSpot",
-   "titolo": "Senior Account Executive,  Mid Market  - Benelux (English Speaking)",
-   "motivo": "Olandese",
-   "url": "https://careers.hubspot.com/en/jobs/5983376?gh_jid=5983376"
   },
   {
    "azienda": "Intercom",
@@ -472,18 +454,6 @@
    "titolo": "Sales Development Representative, Outbound - Benelux",
    "motivo": "Olandese",
    "url": "https://ats.rippling.com/rippling/jobs/91392952-b7df-4157-96e9-89ad82874a8a"
-  },
-  {
-   "azienda": "ServiceNow",
-   "titolo": "Business Development Representative (Native/Fluent Dutch, Finnish, Swedish OR Norwegian Speaking)",
-   "motivo": "Olandese",
-   "url": "https://jobs.smartrecruiters.com/servicenow/744000162602380"
-  },
-  {
-   "azienda": "ServiceNow",
-   "titolo": "Commercial Growth AE - Dutch Speaking",
-   "motivo": "Olandese",
-   "url": "https://jobs.smartrecruiters.com/servicenow/744000162455619"
   },
   {
    "azienda": "Stripe",
@@ -648,6 +618,12 @@
    "url": "https://www.klaviyo.com/careers/jobs/8215612003?gh_jid=8215612003"
   },
   {
+   "azienda": "Klaviyo",
+   "titolo": "Outbound Business Development Representative - DACH Enterprise",
+   "motivo": "Tedesco",
+   "url": "https://www.klaviyo.com/careers/jobs/8222559003?gh_jid=8222559003"
+  },
+  {
    "azienda": "MongoDB",
    "titolo": "Account Development Representative, German Speaking",
    "motivo": "Tedesco",
@@ -778,18 +754,6 @@
    "titolo": "Business Development Representative - English Speaking (UKI and Nordilux)",
    "motivo": "mercato UK/Irlanda",
    "url": "https://careers.hubspot.com/en/jobs/8038099?gh_jid=8038099"
-  },
-  {
-   "azienda": "HubSpot",
-   "titolo": "Lead Account Executive, Corporate - UKI",
-   "motivo": "mercato UK/Irlanda",
-   "url": "https://careers.hubspot.com/en/jobs/5986932?gh_jid=5986932"
-  },
-  {
-   "azienda": "HubSpot",
-   "titolo": "Lead Account Executive, Corporate - UKI",
-   "motivo": "mercato UK/Irlanda",
-   "url": "https://careers.hubspot.com/en/jobs/5986931?gh_jid=5986931"
   },
   {
    "azienda": "HubSpot",
@@ -1016,37 +980,21 @@
    "prima_vista": "2026-11-06"
   },
   {
-   "id": "ServiceNow|Intern – Business Development Representative (Native/Fluent Dutch, Finnish, Danish, Norwegian, Swedish, Spanish, Italian, Swedish, Arabic OR French Speaking)|Dublin ie",
-   "azienda": "ServiceNow",
-   "titolo": "Intern – Business Development Representative (Native/Fluent Dutch, Finnish, Danish, Norwegian, Swedish, Spanish, Italian, Swedish, Arabic OR French Speaking)",
-   "luogo": "Dublin ie",
-   "url": "https://jobs.smartrecruiters.com/servicenow/744000161449069",
-   "descrizione": "",
+   "id": "DocuSign|Enterprise Account Executive|Dublin (Italy)",
+   "azienda": "DocuSign",
+   "titolo": "Enterprise Account Executive",
+   "luogo": "Dublin (Italy)",
+   "url": "https://careers.docusign.com/jobs/32046",
+   "descrizione": "Company Overview Docusign brings agreements to life. More than 1.8 million customers and more than a billion people in over 180 countries use Docusign solutions to accelerate the process of doing business and simplify people’s lives. With intelligent agreement management, Docusign unleashes business-critical data that is trapped inside of documents. Until now, these were disconnected from business systems of record, costing businesses time, money, and opportunity. Using the Docusign AI-native IAM platform, companies can create, commit, and manage agreements with solutions created by the #1 company in e-signature and contract lifecycle management (CLM). What you'll do The Enterprise Account Executive is responsible for developing and managing strategic customer relationships within large enterprise accounts. This individual will own the full sales cycle, from prospecting and pipeline…",
    "italiano": true,
    "altre_lingue": [],
    "stelle": 3,
    "motivi": [
-    "italiano nel titolo (+3)",
-    "ruolo SDR/BDR (+1)",
-    "stage/internship (-2)"
-   ],
-   "prima_vista": "2026-11-13"
-  },
-  {
-   "id": "HubSpot|Account Executive, Small Business - Central & East Europe|Remote - Ireland",
-   "azienda": "HubSpot",
-   "titolo": "Account Executive, Small Business - Central & East Europe",
-   "luogo": "Remote - Ireland",
-   "url": "https://careers.hubspot.com/en/jobs/5986171?gh_jid=5986171",
-   "descrizione": "As an Account Executive at HubSpot, you use selling strategies to find new business and help them grow using HubSpot software. You benefit from inbound leads and research prospects to create outreach strategies. You run online demos of the HubSpot software and successfully sell the HubSpot value proposition. Your target clients will largely consist of small-sized businesses. \nWe are actively hiring for a Small Business Account Executive; candidates have the choice to be office, flex or remotely located in Republic of Ireland or Germany only!! Please check out this article for more context: The Future of Work at HubSpot: How We're Building a Hybrid Company.\nWhat are the responsibilities of an Account Executive?\nIn this role, you will need to:\n• Quickly identify challenges that our prospective customers face and discover the best inbound marketing solutions for their business\n•…",
-   "italiano": false,
-   "altre_lingue": [],
-   "stelle": 3,
-   "motivi": [
+    "italiano nel testo (+2)",
     "Account Executive (+1)",
-    "mercato europeo/internazionale (+1)"
+    "AE senior/enterprise (-1)"
    ],
-   "prima_vista": "2026-11-13"
+   "prima_vista": "2026-12-04"
   },
   {
    "id": "Gong|Commercial Account Executive, EMEA|Dublin",
@@ -1115,7 +1063,7 @@
    "azienda": "Fiserv",
    "titolo": "Inside Sales Executive",
    "luogo": "Dublin",
-   "url": "https://careers.fiserv.com/us/en/job/R-10407269",
+   "url": "https://careers.fiserv.com/us/en/job/R-10407270",
    "descrizione": "Take on the role of Inside Sales Executive and help drive new sales opportunities by building trusted client relationships and guiding businesses through modern payments solutions. Manage the sales process from outreach to deal closure, requiring strong consultative skills and a proactive approach. Ideal for candidates with experience in sales or client-facing roles.",
    "italiano": false,
    "altre_lingue": [],
@@ -1156,21 +1104,6 @@
    "prima_vista": "2026-11-23"
   },
   {
-   "id": "ServiceNow|Commercial Solution Sales Executive, Employee Experience|Dublin ie",
-   "azienda": "ServiceNow",
-   "titolo": "Commercial Solution Sales Executive, Employee Experience",
-   "luogo": "Dublin ie",
-   "url": "https://jobs.smartrecruiters.com/servicenow/744000162791593",
-   "descrizione": "",
-   "italiano": false,
-   "altre_lingue": [],
-   "stelle": 2,
-   "motivi": [
-    "Account Executive (+1)"
-   ],
-   "prima_vista": "2026-11-20"
-  },
-  {
    "id": "Stripe|Account Executive, SaaS Platforms Grower|Dublin",
    "azienda": "Stripe",
    "titolo": "Account Executive, SaaS Platforms Grower",
@@ -1201,23 +1134,6 @@
    "prima_vista": "2026-11-18"
   },
   {
-   "id": "HubSpot|Senior Account Executive - Central & East Europe|Remote - Ireland",
-   "azienda": "HubSpot",
-   "titolo": "Senior Account Executive - Central & East Europe",
-   "luogo": "Remote - Ireland",
-   "url": "https://careers.hubspot.com/en/jobs/5986419?gh_jid=5986419",
-   "descrizione": "What will you get to do in this Mid-Market Central & East Europe Account Executive role?\nAs an Account Executive at HubSpot, you use inbound selling strategies to find new business and help them grow using HubSpot software. You benefit from inbound leads and partner with Business Development Reps to research prospects and create outreach strategies. You run online demos of the HubSpot software and successfully sell the HubSpot value proposition. Your target clients will largely consist of mid-sized businesses. This position would be based out of your home office working in an inside sales model, and it is a full closing role.\nCandidates are eligible to be office, flex or remotely located in Republic of Ireland or Germany based on individual preference! Please check out this article for more context: The Future of Work at HubSpot: How We're Building a Hybrid Company.\nWhat are the…",
-   "italiano": false,
-   "altre_lingue": [],
-   "stelle": 2,
-   "motivi": [
-    "Account Executive (+1)",
-    "AE senior/enterprise (-1)",
-    "mercato europeo/internazionale (+1)"
-   ],
-   "prima_vista": "2026-11-13"
-  },
-  {
    "id": "Stripe|Account Executive, Scaled Hunter – Startup SaaS Platforms (ROE)|Dublin",
    "azienda": "Stripe",
    "titolo": "Account Executive, Scaled Hunter – Startup SaaS Platforms (ROE)",
@@ -1231,21 +1147,6 @@
     "Account Executive (+1)"
    ],
    "prima_vista": "2026-11-10"
-  },
-  {
-   "id": "Intercom|Account Executive, Commercial|Dublin, Ireland",
-   "azienda": "Intercom",
-   "titolo": "Account Executive, Commercial",
-   "luogo": "Dublin, Ireland",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8213488",
-   "descrizione": "Fin, now part of Salesforce, is on a mission to help businesses provide perfect customer experiences.\nOur AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journey, from service, to sales, to ecommerce. Powered by our own AI models, Fin resolves complex customer issues end-to-end across every channel, with minimal set-up and integration. Fin can also be combined with our natively integrated Intercom help desk, giving modern support teams one single system.\nTogether with Salesforce, the #1 AI CRM, where humans with agents drive customer success, we're building the future of customer experience. Here, ambition meets action. Tech meets trust. And innovation isn't a buzzword, it's a way of life. The world of work as we know it is changing, and we're looking for Trailblazers…",
-   "italiano": false,
-   "altre_lingue": [],
-   "stelle": 2,
-   "motivi": [
-    "Account Executive (+1)"
-   ],
-   "prima_vista": "2026-11-09"
   },
   {
    "id": "Stripe|Account Executive, SMB Commercial - Existing Business|Dublin",
@@ -1458,12 +1359,12 @@
    "prima_vista": "2026-10-28"
   },
   {
-   "id": "ServiceNow|Sr Commercial Solution Sales Executive, Employee Experience|Dublin ie",
-   "azienda": "ServiceNow",
-   "titolo": "Sr Commercial Solution Sales Executive, Employee Experience",
-   "luogo": "Dublin ie",
-   "url": "https://jobs.smartrecruiters.com/servicenow/744000162792449",
-   "descrizione": "",
+   "id": "DocuSign|Sr. Account Executive, Commercial Sales|Dublin (Ontario, Canada)",
+   "azienda": "DocuSign",
+   "titolo": "Sr. Account Executive, Commercial Sales",
+   "luogo": "Dublin (Ontario, Canada)",
+   "url": "https://careers.docusign.com/jobs/32972",
+   "descrizione": "Company Overview Docusign brings agreements to life. More than 1.8 million customers and more than a billion people in over 180 countries use Docusign solutions to accelerate the process of doing business and simplify people’s lives. With intelligent agreement management, Docusign unleashes business-critical data that is trapped inside of documents. Until now, these were disconnected from business systems of record, costing businesses time, money, and opportunity. Using the Docusign AI-native IAM platform, companies can create, commit, and manage agreements with solutions created by the #1 company in e-signature and contract lifecycle management (CLM). What you'll do As the Sr. Account Executive (AE), you are a highly motivated self-starter who is responsible for developing and closing new business or expanding our footprint in current customers in an assigned geographic (Canada)…",
    "italiano": false,
    "altre_lingue": [],
    "stelle": 1,
@@ -1471,7 +1372,7 @@
     "Account Executive (+1)",
     "AE senior/enterprise (-1)"
    ],
-   "prima_vista": "2026-11-20"
+   "prima_vista": "2026-12-04"
   },
   {
    "id": "Gong|Enterprise Account Executive|Dublin",
