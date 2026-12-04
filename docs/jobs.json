@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-04T08:42+00:00",
- "fonti_lette": 70,
+ "aggiornato": "2026-12-04T22:16+00:00",
+ "fonti_lette": 75,
  "fonti_totali": 83,
  "aziende_lette": [
   "Abnormal Security",
@@ -11,7 +11,9 @@
   "Anthropic",
   "Asana",
   "CarTrawler",
+  "Cisco",
   "Coinbase",
+  "CrowdStrike",
   "Databricks",
   "Datadog",
   "DocuSign",
@@ -28,6 +30,7 @@
   "Gong",
   "Google",
   "Guidewire Software",
+  "Hewlett Packard Enterprise",
   "HubSpot",
   "Huntress",
   "IBM",
@@ -46,6 +49,7 @@
   "Payoneer",
   "Pinterest",
   "Pipedrive",
+  "Proofpoint",
   "Qualtrics",
   "Red Hat",
   "Rippling",
@@ -71,22 +75,18 @@
   "Wiz",
   "Workday",
   "Workhuman",
+  "Workvivo / Zoom",
   "X (ex Twitter)",
   "ZoomInfo"
  ],
  "problemi": [
   "Circle: errore lettura (JSONDecodeError)",
-  "Cisco: errore lettura (JSONDecodeError)",
-  "CrowdStrike: errore lettura (JSONDecodeError)",
   "Etsy: errore lettura (JSONDecodeError)",
-  "Hewlett Packard Enterprise: errore lettura (JSONDecodeError)",
-  "LetsGetChecked: errore lettura (ValueError)",
+  "LetsGetChecked: errore lettura (JSONDecodeError)",
   "Mastercard Tech Hub: errore lettura (JSONDecodeError)",
   "PayPal: errore lettura (JSONDecodeError)",
-  "Proofpoint: errore lettura (JSONDecodeError)",
   "Salesforce: errore lettura (JSONDecodeError)",
   "Sprinklr: errore lettura (JSONDecodeError)",
-  "Workvivo / Zoom: errore lettura (JSONDecodeError)",
   "Zendesk: errore lettura (JSONDecodeError)"
  ],
  "pesi": {
@@ -101,12 +101,6 @@
   "stage": -2
  },
  "escluse": [
-  {
-   "azienda": "Abnormal Security",
-   "titolo": "Sales Development Representative, Middle East Market",
-   "motivo": "Arabo",
-   "url": "https://abnormal.ai/careers/jobs/8222101003?gh_jid=8222101003"
-  },
   {
    "azienda": "Intercom",
    "titolo": "Account Executive, Commercial (Arabic)",
@@ -142,12 +136,6 @@
    "titolo": "Account Executive, EMEA Apps, New Business (Russian, English)",
    "motivo": "CEE/Est",
    "url": "https://www.google.com/about/careers/applications/jobs/results/101890478001005254"
-  },
-  {
-   "azienda": "Notion",
-   "titolo": "Business Development Representative, CEE",
-   "motivo": "CEE/Est",
-   "url": "https://jobs.ashbyhq.com/notion/8d2532a9-a1a8-48ec-8de3-b3646bd70423"
   },
   {
    "azienda": "Stripe",
@@ -271,12 +259,6 @@
   },
   {
    "azienda": "Stripe",
-   "titolo": "Account Executive - Platforms Hunter (French Fluency)",
-   "motivo": "Francese",
-   "url": "https://stripe.com/jobs/search?gh_jid=8241292"
-  },
-  {
-   "azienda": "Stripe",
    "titolo": "Account Executive, Existing Business, French",
    "motivo": "Francese",
    "url": "https://stripe.com/jobs/search?gh_jid=8286680"
@@ -388,12 +370,6 @@
    "titolo": "Business Development Representative Nordics (Norwegian, Swedish or Danish)",
    "motivo": "Nordiche",
    "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/Ireland-Dublin/Corporate-Sales-Development-Nordics--Norwegian--Swedish---Dutch-_JR-0095228"
-  },
-  {
-   "azienda": "Abnormal Security",
-   "titolo": "Sales Development Representative, Dutch Speaking",
-   "motivo": "Olandese",
-   "url": "https://abnormal.ai/careers/jobs/8036661003?gh_jid=8036661003"
   },
   {
    "azienda": "DocuSign",
@@ -540,12 +516,6 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8112239"
   },
   {
-   "azienda": "Abnormal Security",
-   "titolo": "Sales Development Representative, German Speaking",
-   "motivo": "Tedesco",
-   "url": "https://abnormal.ai/careers/jobs/7999013003?gh_jid=7999013003"
-  },
-  {
    "azienda": "Datadog",
    "titolo": "Commercial Account Executive (DACH)",
    "motivo": "Tedesco",
@@ -574,12 +544,6 @@
    "titolo": "Market Development Representative (German Speaker)",
    "motivo": "Tedesco",
    "url": "https://careers.docusign.com/jobs/30450"
-  },
-  {
-   "azienda": "GitLab",
-   "titolo": "Business Development Representative, German Speaking",
-   "motivo": "Tedesco",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8872457002"
   },
   {
    "azienda": "Gong",
@@ -642,6 +606,12 @@
    "url": "https://jobs.ashbyhq.com/notion/d0b9e586-bdf9-4df2-a512-371a6492b2d9"
   },
   {
+   "azienda": "Qualtrics",
+   "titolo": "Account Executive - DACH",
+   "motivo": "Tedesco",
+   "url": "https://www.qualtrics.com/careers/us/en/job/8441960?gh_jid=8441960"
+  },
+  {
    "azienda": "Rippling",
    "titolo": "Business Development Representative, Outbound (German speaking)",
    "motivo": "Tedesco",
@@ -688,6 +658,12 @@
    "titolo": "SMB Strategic New Business Executive - DACH",
    "motivo": "Tedesco",
    "url": "https://lifeattiktok.com/search/7619017940667550005"
+  },
+  {
+   "azienda": "Vanta",
+   "titolo": "Account Executive, Early Stage - DACH",
+   "motivo": "Tedesco",
+   "url": "https://jobs.ashbyhq.com/vanta/7bdf410b-882e-4795-844b-44bc751a3ab2"
   },
   {
    "azienda": "Vanta",
@@ -772,6 +748,12 @@
    "titolo": "Business Development Representative, UKI",
    "motivo": "mercato UK/Irlanda",
    "url": "https://jobs.ashbyhq.com/notion/f14ce537-e859-4f1d-bcd5-d12cdfe9c05d"
+  },
+  {
+   "azienda": "Qualtrics",
+   "titolo": "Account Executive - UKI",
+   "motivo": "mercato UK/Irlanda",
+   "url": "https://www.qualtrics.com/careers/us/en/job/8441946?gh_jid=8441946"
   },
   {
    "azienda": "Rippling",
@@ -1134,21 +1116,6 @@
    "prima_vista": "2026-11-18"
   },
   {
-   "id": "Stripe|Account Executive, Scaled Hunter – Startup SaaS Platforms (ROE)|Dublin",
-   "azienda": "Stripe",
-   "titolo": "Account Executive, Scaled Hunter – Startup SaaS Platforms (ROE)",
-   "luogo": "Dublin",
-   "url": "https://stripe.com/jobs/search?gh_jid=8319461",
-   "descrizione": "About Stripe\nStripe is a financial infrastructure platform for businesses. Millions of companies, from the world's largest enterprises to the most ambitious startups, use Stripe to accept payments, grow their revenue, and open up new business opportunities. Our mission is to increase the GDP of the internet, and we have a lot of work ahead. That gives you an unusual opportunity to help put the global economy within everyone's reach while doing the most important work of your career.\nAbout the team\nThe Startup SaaS Platform team works with European startups in one of Stripe's most strategic segments. SaaS platforms are companies that use Stripe to embed payments and make financial services a core part of their own product, such as Shopify, Mindbody and Lightspeed. For these companies, their partnership with Stripe is vital to the success of their business.\nSaaS platforms are a global…",
-   "italiano": false,
-   "altre_lingue": [],
-   "stelle": 2,
-   "motivi": [
-    "Account Executive (+1)"
-   ],
-   "prima_vista": "2026-11-10"
-  },
-  {
    "id": "Stripe|Account Executive, SMB Commercial - Existing Business|Dublin",
    "azienda": "Stripe",
    "titolo": "Account Executive, SMB Commercial - Existing Business",
@@ -1230,21 +1197,6 @@
    "luogo": "Dublin",
    "url": "https://stripe.com/jobs/search?gh_jid=8211151",
    "descrizione": "Who we are\nAbout Stripe\nStripe is a financial infrastructure platform for businesses. Millions of companies—from the world's largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.\nAbout the team\nProduct Sales is a team of deep functional and technical specialists who both lead and advise on deals for the most strategically important products in the Stripe portfolio. Revenue and Finance Automation (RFA) Product Sales is tasked with attacking a $100B market opportunity for back-office finance automation across billing, tax, revenue reporting, and…",
-   "italiano": false,
-   "altre_lingue": [],
-   "stelle": 2,
-   "motivi": [
-    "Account Executive (+1)"
-   ],
-   "prima_vista": "2026-10-28"
-  },
-  {
-   "id": "Stripe|Account Executive, Product - Tax|London OR Dublin",
-   "azienda": "Stripe",
-   "titolo": "Account Executive, Product - Tax",
-   "luogo": "London OR Dublin",
-   "url": "https://stripe.com/jobs/search?gh_jid=8196288",
-   "descrizione": "Who we are\nAbout Stripe\nStripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.\nAbout the team\nProduct Sales is a team of functional and technical specialists who both lead and advise on deals for the most strategically important products in Stripe’s portfolio. Revenue suite Product Sales is tasked with attacking a $100B market opportunity for back office finance automation across billing, tax, revenue reporting, and data.\nWhat you’ll do\nAs a Tax Account…",
    "italiano": false,
    "altre_lingue": [],
    "stelle": 2,
@@ -1357,6 +1309,21 @@
     "Account Executive (+1)"
    ],
    "prima_vista": "2026-10-28"
+  },
+  {
+   "id": "Cisco|Portfolio Account Executive - Ireland|Dublin + altre sedi (3 Locations)",
+   "azienda": "Cisco",
+   "titolo": "Portfolio Account Executive - Ireland",
+   "luogo": "Dublin + altre sedi (3 Locations)",
+   "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Dublin-Ireland/Portfolio-Account-Executive---Ireland_2028264-1",
+   "descrizione": "",
+   "italiano": false,
+   "altre_lingue": [],
+   "stelle": 2,
+   "motivi": [
+    "Account Executive (+1)"
+   ],
+   "prima_vista": ""
   },
   {
    "id": "DocuSign|Sr. Account Executive, Commercial Sales|Dublin (Ontario, Canada)",
