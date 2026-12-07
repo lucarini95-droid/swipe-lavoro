@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-06T15:01+00:00",
- "fonti_lette": 67,
+ "aggiornato": "2026-12-07T18:08+00:00",
+ "fonti_lette": 82,
  "fonti_totali": 83,
  "aziende_lette": [
   "Abnormal Security",
@@ -11,7 +11,10 @@
   "Anthropic",
   "Asana",
   "CarTrawler",
+  "Circle",
+  "Cisco",
   "Coinbase",
+  "CrowdStrike",
   "Databricks",
   "Datadog",
   "DocuSign",
@@ -19,6 +22,8 @@
   "Dun & Bradstreet",
   "Elastic",
   "Ericsson",
+  "Etsy",
+  "FIS",
   "Fenergo",
   "Fiserv",
   "Flipdish",
@@ -26,6 +31,8 @@
   "GitLab",
   "Gong",
   "Google",
+  "Guidewire Software",
+  "Hewlett Packard Enterprise",
   "HubSpot",
   "Huntress",
   "IBM",
@@ -33,6 +40,7 @@
   "Klaviyo",
   "LearnUpon",
   "Lightspeed",
+  "Mastercard Tech Hub",
   "Mews",
   "Microsoft",
   "MongoDB",
@@ -41,15 +49,19 @@
   "Okta",
   "OpenAI",
   "Oracle",
+  "PayPal",
   "Payoneer",
   "Pinterest",
   "Pipedrive",
+  "Proofpoint",
   "Qualtrics",
+  "Red Hat",
   "Rippling",
   "Salesforce",
   "ServiceNow",
   "Sitecore",
   "Snowflake",
+  "Sprinklr",
   "Squarespace",
   "Stripe",
   "SumUp",
@@ -67,27 +79,15 @@
   "Wayflyer",
   "Wix",
   "Wiz",
+  "Workday",
   "Workhuman",
+  "Workvivo / Zoom",
   "X (ex Twitter)",
+  "Zendesk",
   "ZoomInfo"
  ],
  "problemi": [
-  "Circle: errore lettura (JSONDecodeError)",
-  "Cisco: errore lettura (JSONDecodeError)",
-  "CrowdStrike: errore lettura (JSONDecodeError)",
-  "Etsy: errore lettura (JSONDecodeError)",
-  "FIS: errore lettura (JSONDecodeError)",
-  "Guidewire Software: errore lettura (JSONDecodeError)",
-  "Hewlett Packard Enterprise: errore lettura (JSONDecodeError)",
-  "LetsGetChecked: errore lettura (JSONDecodeError)",
-  "Mastercard Tech Hub: errore lettura (JSONDecodeError)",
-  "PayPal: errore lettura (JSONDecodeError)",
-  "Proofpoint: errore lettura (JSONDecodeError)",
-  "Red Hat: errore lettura (JSONDecodeError)",
-  "Sprinklr: errore lettura (JSONDecodeError)",
-  "Workday: errore lettura (JSONDecodeError)",
-  "Workvivo / Zoom: errore lettura (JSONDecodeError)",
-  "Zendesk: errore lettura (JSONDecodeError)"
+  "LetsGetChecked: errore lettura (ValueError)"
  ],
  "pesi": {
   "base": 1,
@@ -130,6 +130,12 @@
    "titolo": "Account Executive, Global - MENA",
    "motivo": "Arabo",
    "url": "https://ats.rippling.com/rippling/jobs/ca31b1fb-4c3a-4b06-ac01-3cc320dc456f"
+  },
+  {
+   "azienda": "Zendesk",
+   "titolo": "Commercial Account Executive UAE - Arabic Speaking",
+   "motivo": "Arabo",
+   "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Dublin-Ireland/Commercial-Account-Executive-UAE---Arabic-Speaking_R35998"
   },
   {
    "azienda": "Google",
@@ -282,12 +288,6 @@
    "url": "https://www.klaviyo.com/careers/jobs/8215618003?gh_jid=8215618003"
   },
   {
-   "azienda": "MongoDB",
-   "titolo": "Account Development Representative, French Speaking",
-   "motivo": "Francese",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=7335567"
-  },
-  {
    "azienda": "Notion",
    "titolo": "Business Development Representative, France",
    "motivo": "Francese",
@@ -298,12 +298,6 @@
    "titolo": "Business Development Representative -France",
    "motivo": "Francese",
    "url": "https://www.okta.com/company/careers/opportunity/8336721?gh_jid=8336721"
-  },
-  {
-   "azienda": "Okta",
-   "titolo": "Sales Development Representative, French",
-   "motivo": "Francese",
-   "url": "https://www.okta.com/company/careers/opportunity/6841832?gh_jid=6841832"
   },
   {
    "azienda": "Rippling",
@@ -522,6 +516,18 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8419418"
   },
   {
+   "azienda": "Workday",
+   "titolo": "Business Development Representative Nordics (Norwegian, Swedish or Danish)",
+   "motivo": "Nordiche",
+   "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/Ireland-Dublin/Corporate-Sales-Development-Nordics--Norwegian--Swedish---Dutch-_JR-0095228"
+  },
+  {
+   "azienda": "Zendesk",
+   "titolo": "SMB Account Executive (New Business) - Nordics",
+   "motivo": "Nordiche",
+   "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Dublin-Ireland/New-Business-Account-Executive_R35943"
+  },
+  {
    "azienda": "DocuSign",
    "titolo": "Account Executive, SMB - Dutch Speaking (Future Opportunities)",
    "motivo": "Olandese",
@@ -540,12 +546,6 @@
    "url": "https://job-boards.greenhouse.io/intercom/jobs/8412082"
   },
   {
-   "azienda": "MongoDB",
-   "titolo": "Account Development Representative - Benelux/Nordics",
-   "motivo": "Olandese",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8240010"
-  },
-  {
    "azienda": "New Relic",
    "titolo": "Senior Account Executive - Dutch Speaking",
    "motivo": "Olandese",
@@ -562,12 +562,6 @@
    "titolo": "Business Development Representative - Dutch",
    "motivo": "Olandese",
    "url": "https://www.okta.com/company/careers/opportunity/8336713?gh_jid=8336713"
-  },
-  {
-   "azienda": "Okta",
-   "titolo": "Sales Development Representative - Benelux",
-   "motivo": "Olandese",
-   "url": "https://www.okta.com/company/careers/opportunity/6629089?gh_jid=6629089"
   },
   {
    "azienda": "Qualtrics",
@@ -688,12 +682,6 @@
    "titolo": "Business Development Representative - Iberia",
    "motivo": "Spagnolo",
    "url": "https://careers.hubspot.com/en/jobs/8038105?gh_jid=8038105"
-  },
-  {
-   "azienda": "MongoDB",
-   "titolo": "Account Development Representative, Spanish Speaking",
-   "motivo": "Spagnolo",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=7335205"
   },
   {
    "azienda": "MongoDB",
@@ -889,7 +877,7 @@
   },
   {
    "azienda": "Stripe",
-   "titolo": "Sales Development Representative (German fluency)",
+   "titolo": "Sales Development Representative (German Fluency)",
    "motivo": "Tedesco",
    "url": "https://stripe.com/jobs/search?gh_jid=6570259"
   },
@@ -910,6 +898,12 @@
    "titolo": "Business Development Representative [German Fluency]",
    "motivo": "Tedesco",
    "url": "https://jobs.ashbyhq.com/vanta/cb338edc-a332-4f01-ab3f-b3e45ade44ba"
+  },
+  {
+   "azienda": "Zendesk",
+   "titolo": "Senior SMB Account Executive - German Speaking",
+   "motivo": "Tedesco",
+   "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Remote-Germany/Senior-SMB-Account-Executive_R35742"
   },
   {
    "azienda": "DocuSign",
@@ -942,16 +936,16 @@
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Business-Development-Representative---African-Market--Any-African-language-Speakers-_JR345317"
   },
   {
+   "azienda": "Zendesk",
+   "titolo": "Commercial Account Executive - South Africa",
+   "motivo": "mercato Africa",
+   "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Dublin-Ireland/Commercial-Account-Executive---South-Africa_R35999"
+  },
+  {
    "azienda": "Datadog",
    "titolo": "Senior Commercial Account Executive (UKI)",
    "motivo": "mercato UK/Irlanda",
    "url": "https://careers.datadoghq.com/detail/8336757/?gh_jid=8336757"
-  },
-  {
-   "azienda": "DocuSign",
-   "titolo": "Market Development Representative (UK/IE Markets)",
-   "motivo": "mercato UK/Irlanda",
-   "url": "https://careers.docusign.com/jobs/30595"
   },
   {
    "azienda": "Gong",
@@ -966,22 +960,10 @@
    "url": "https://www.google.com/about/careers/applications/jobs/results/140671192636760774"
   },
   {
-   "azienda": "Google",
-   "titolo": "Account Executive, UKI, New Business (English)",
-   "motivo": "mercato UK/Irlanda",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/105023783344972486"
-  },
-  {
    "azienda": "HubSpot",
    "titolo": "Business Development Representative - English Speaking (UKI and Nordilux)",
    "motivo": "mercato UK/Irlanda",
    "url": "https://careers.hubspot.com/en/jobs/8038099?gh_jid=8038099"
-  },
-  {
-   "azienda": "HubSpot",
-   "titolo": "Senior Account Executive - Mid Market, UK/I Market (Ireland Based: Office, Flex or Remote)",
-   "motivo": "mercato UK/Irlanda",
-   "url": "https://careers.hubspot.com/en/jobs/6879961?gh_jid=6879961"
   },
   {
    "azienda": "MongoDB",
@@ -1096,6 +1078,18 @@
    "titolo": "Account Executive, Early Stage - UK&I",
    "motivo": "mercato UK/Irlanda",
    "url": "https://jobs.ashbyhq.com/vanta/7e8b02ec-cf23-41de-87c7-3910459f34a2"
+  },
+  {
+   "azienda": "Zendesk",
+   "titolo": "SMB Account Executive, UKI",
+   "motivo": "mercato UK/Irlanda",
+   "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/London-United-Kingdom/New-Business-Account-Executive_R35938"
+  },
+  {
+   "azienda": "Zendesk",
+   "titolo": "Senior Commercial Account Executive, UKI",
+   "motivo": "mercato UK/Irlanda",
+   "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Dublin-Ireland/Senior-Commercial-Account-Executive--UKI---New-Business_R35408"
   },
   {
    "azienda": "MongoDB",
@@ -1278,22 +1272,6 @@
    "prima_vista": ""
   },
   {
-   "id": "Salesforce|Sales Development Representative - Italian Market|Ireland - Dublin",
-   "azienda": "Salesforce",
-   "titolo": "Sales Development Representative - Italian Market",
-   "luogo": "Ireland - Dublin",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Sales-Development-Representative---Italian-Market_JR364205-1",
-   "descrizione": "",
-   "italiano": true,
-   "altre_lingue": [],
-   "stelle": 5,
-   "motivi": [
-    "italiano nel titolo (+3)",
-    "ruolo SDR/BDR (+1)"
-   ],
-   "prima_vista": ""
-  },
-  {
    "id": "MongoDB|Account Development Representative, Italian Speaking|Dublin",
    "azienda": "MongoDB",
    "titolo": "Account Development Representative, Italian Speaking",
@@ -1348,7 +1326,7 @@
    "titolo": "Commercial Account Executive, EMEA",
    "luogo": "Dublin",
    "url": "https://job-boards.greenhouse.io/gongio/jobs/4638119006",
-   "descrizione": "Gong harnesses the power of AI to transform how revenue teams win. The Gong Revenue AI Operating System unifies data, insights, and workflows into a single, trusted system that observes, guides, and acts alongside the world’s most successful revenue teams. Powered by the Gong Revenue Graph, AI-powered intelligence, specialized agents, and trusted applications, Gong helps more than 5,000 companies around the world deeply understand their teams and customers, automate critical sales workflows, and close more deals with less effort. For more information, visit www.gong.io.\nAt Gong, you will join a company built on innovative products, ambitious goals, and passionate people. We are shaping the future of revenue intelligence and we want people who are excited to build what comes next. You will work with a team that dreams big, moves fast, and cares deeply about the craft and about each…",
+   "descrizione": "Gong is the Revenue AI company, helping revenue teams win more with less work. Powered by the world’s largest revenue graph, Gong learns from every customer interaction and connects it to what happened next. Its purpose-built agents work side by side with people: agents handle the research, outreach, and admin, while people build relationships and make decisions. Built-in context, permissions, and oversight keep people in control. More than 5,000 organizations worldwide, including Anthropic, AT&T, Cisco, Experian, Snowflake and more, use Gong to unlock their full revenue potential. For more information, visit www.gong.io.\nAt Gong, you will join a company built on innovative products, ambitious goals, and passionate people. We are shaping the future of Revenue AI and we want people who are excited to build what comes next. You will work with a team that dreams big, moves fast, and cares…",
    "italiano": false,
    "altre_lingue": [],
    "stelle": 3,
@@ -1391,6 +1369,21 @@
    "prima_vista": ""
   },
   {
+   "id": "Salesforce|Sales Development Representative - Public Sector & NGO's|Ireland - Dublin",
+   "azienda": "Salesforce",
+   "titolo": "Sales Development Representative - Public Sector & NGO's",
+   "luogo": "Ireland - Dublin",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Sales-Development-Representative---Public-Sector---NGO-s_JR370632-1",
+   "descrizione": "",
+   "italiano": false,
+   "altre_lingue": [],
+   "stelle": 2,
+   "motivi": [
+    "ruolo SDR/BDR (+1)"
+   ],
+   "prima_vista": "2026-12-07"
+  },
+  {
    "id": "DocuSign|Account Executive, Small to Medium Business - Emerging Markets|Dublin, Ireland",
    "azienda": "DocuSign",
    "titolo": "Account Executive, Small to Medium Business - Emerging Markets",
@@ -1425,7 +1418,7 @@
    "azienda": "Fiserv",
    "titolo": "Inside Sales Executive",
    "luogo": "Dublin",
-   "url": "https://careers.fiserv.com/us/en/job/R-10407270",
+   "url": "https://careers.fiserv.com/us/en/job/R-10407269",
    "descrizione": "Take on the role of Inside Sales Executive and help drive new sales opportunities by building trusted client relationships and guiding businesses through modern payments solutions. Manage the sales process from outreach to deal closure, requiring strong consultative skills and a proactive approach. Ideal for candidates with experience in sales or client-facing roles.",
    "italiano": false,
    "altre_lingue": [],
@@ -1447,21 +1440,6 @@
    "stelle": 2,
    "motivi": [
     "Account Executive (+1)"
-   ],
-   "prima_vista": "2026-11-23"
-  },
-  {
-   "id": "Stripe|Sales Development Representative|Dublin",
-   "azienda": "Stripe",
-   "titolo": "Sales Development Representative",
-   "luogo": "Dublin",
-   "url": "https://stripe.com/jobs/search?gh_jid=8048266",
-   "descrizione": "Who we are\nAbout Stripe\nStripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.\nAbout the team\nAs a Sales Development Representative (SDR) at Stripe, you will drive Stripe’s future growth engine by working with Demand Gen and the Account Executive team to qualify leads and collaboratively build Stripe’s sales pipeline. You get excited about engaging with prospects to better qualify needs. You are adept at identifying high value opportunities and capable…",
-   "italiano": false,
-   "altre_lingue": [],
-   "stelle": 2,
-   "motivi": [
-    "ruolo SDR/BDR (+1)"
    ],
    "prima_vista": "2026-11-23"
   },
@@ -1796,6 +1774,21 @@
    "prima_vista": ""
   },
   {
+   "id": "Cisco|Portfolio Account Executive - Ireland|Dublin + altre sedi (3 Locations)",
+   "azienda": "Cisco",
+   "titolo": "Portfolio Account Executive - Ireland",
+   "luogo": "Dublin + altre sedi (3 Locations)",
+   "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Dublin-Ireland/Portfolio-Account-Executive---Ireland_2028264-1",
+   "descrizione": "",
+   "italiano": false,
+   "altre_lingue": [],
+   "stelle": 2,
+   "motivi": [
+    "Account Executive (+1)"
+   ],
+   "prima_vista": ""
+  },
+  {
    "id": "DocuSign|Sr. Account Executive, Commercial Sales|Dublin (Ontario, Canada)",
    "azienda": "DocuSign",
    "titolo": "Sr. Account Executive, Commercial Sales",
@@ -1817,7 +1810,7 @@
    "titolo": "Enterprise Account Executive",
    "luogo": "Dublin",
    "url": "https://job-boards.greenhouse.io/gongio/jobs/4129098006",
-   "descrizione": "Gong harnesses the power of AI to transform how revenue teams win. The Gong Revenue AI Operating System unifies data, insights, and workflows into a single, trusted system that observes, guides, and acts alongside the world’s most successful revenue teams. Powered by the Gong Revenue Graph, AI-powered intelligence, specialized agents, and trusted applications, Gong helps more than 5,000 companies around the world deeply understand their teams and customers, automate critical sales workflows, and close more deals with less effort. For more information, visit www.gong.io.\nAt Gong, you will join a company built on innovative products, ambitious goals, and passionate people. We are shaping the future of revenue intelligence and we want people who are excited to build what comes next. You will work with a team that dreams big, moves fast, and cares deeply about the craft and about each…",
+   "descrizione": "Gong is the Revenue AI company, helping revenue teams win more with less work. Powered by the world’s largest revenue graph, Gong learns from every customer interaction and connects it to what happened next. Its purpose-built agents work side by side with people: agents handle the research, outreach, and admin, while people build relationships and make decisions. Built-in context, permissions, and oversight keep people in control. More than 5,000 organizations worldwide, including Anthropic, AT&T, Cisco, Experian, Snowflake and more, use Gong to unlock their full revenue potential. For more information, visit www.gong.io.\nAt Gong, you will join a company built on innovative products, ambitious goals, and passionate people. We are shaping the future of Revenue AI and we want people who are excited to build what comes next. You will work with a team that dreams big, moves fast, and cares…",
    "italiano": false,
    "altre_lingue": [],
    "stelle": 1,
@@ -1865,6 +1858,38 @@
    "titolo": "Senior SMB Account Executive - Core Platform - Central Market",
    "luogo": "Ireland - Dublin",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Senior-SMB-Account-Executive---Core-Platform---Central-Market_JR369803-3",
+   "descrizione": "",
+   "italiano": false,
+   "altre_lingue": [],
+   "stelle": 1,
+   "motivi": [
+    "Account Executive (+1)",
+    "AE senior/enterprise (-1)"
+   ],
+   "prima_vista": ""
+  },
+  {
+   "id": "PayPal|Senior Account Executive - SMB Outbound|Dublin, County Dublin, Ireland",
+   "azienda": "PayPal",
+   "titolo": "Senior Account Executive - SMB Outbound",
+   "luogo": "Dublin, County Dublin, Ireland",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Dublin-County-Dublin-Ireland/Senior-Account-Executive---SMB-Outbound_R0137533-1",
+   "descrizione": "",
+   "italiano": false,
+   "altre_lingue": [],
+   "stelle": 1,
+   "motivi": [
+    "Account Executive (+1)",
+    "AE senior/enterprise (-1)"
+   ],
+   "prima_vista": ""
+  },
+  {
+   "id": "Zendesk|Senior Commercial Account Executive|Dublin + altre sedi (2 Locations)",
+   "azienda": "Zendesk",
+   "titolo": "Senior Commercial Account Executive",
+   "luogo": "Dublin + altre sedi (2 Locations)",
+   "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/London-United-Kingdom/Senior-Commercial-Account-Executive_R35644",
    "descrizione": "",
    "italiano": false,
    "altre_lingue": [],
