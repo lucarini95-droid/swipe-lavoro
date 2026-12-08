@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-07T18:08+00:00",
- "fonti_lette": 82,
+ "aggiornato": "2026-12-08T17:32+00:00",
+ "fonti_lette": 73,
  "fonti_totali": 83,
  "aziende_lette": [
   "Abnormal Security",
@@ -11,7 +11,6 @@
   "Anthropic",
   "Asana",
   "CarTrawler",
-  "Circle",
   "Cisco",
   "Coinbase",
   "CrowdStrike",
@@ -22,7 +21,6 @@
   "Dun & Bradstreet",
   "Elastic",
   "Ericsson",
-  "Etsy",
   "FIS",
   "Fenergo",
   "Fiserv",
@@ -32,7 +30,6 @@
   "Gong",
   "Google",
   "Guidewire Software",
-  "Hewlett Packard Enterprise",
   "HubSpot",
   "Huntress",
   "IBM",
@@ -40,7 +37,6 @@
   "Klaviyo",
   "LearnUpon",
   "Lightspeed",
-  "Mastercard Tech Hub",
   "Mews",
   "Microsoft",
   "MongoDB",
@@ -49,11 +45,9 @@
   "Okta",
   "OpenAI",
   "Oracle",
-  "PayPal",
   "Payoneer",
   "Pinterest",
   "Pipedrive",
-  "Proofpoint",
   "Qualtrics",
   "Red Hat",
   "Rippling",
@@ -61,7 +55,6 @@
   "ServiceNow",
   "Sitecore",
   "Snowflake",
-  "Sprinklr",
   "Squarespace",
   "Stripe",
   "SumUp",
@@ -79,15 +72,22 @@
   "Wayflyer",
   "Wix",
   "Wiz",
-  "Workday",
   "Workhuman",
   "Workvivo / Zoom",
   "X (ex Twitter)",
-  "Zendesk",
   "ZoomInfo"
  ],
  "problemi": [
-  "LetsGetChecked: errore lettura (ValueError)"
+  "Circle: errore lettura (JSONDecodeError)",
+  "Etsy: errore lettura (JSONDecodeError)",
+  "Hewlett Packard Enterprise: errore lettura (JSONDecodeError)",
+  "LetsGetChecked: errore lettura (JSONDecodeError)",
+  "Mastercard Tech Hub: errore lettura (JSONDecodeError)",
+  "PayPal: errore lettura (JSONDecodeError)",
+  "Proofpoint: errore lettura (JSONDecodeError)",
+  "Sprinklr: errore lettura (JSONDecodeError)",
+  "Workday: errore lettura (JSONDecodeError)",
+  "Zendesk: errore lettura (JSONDecodeError)"
  ],
  "pesi": {
   "base": 1,
@@ -130,12 +130,6 @@
    "titolo": "Account Executive, Global - MENA",
    "motivo": "Arabo",
    "url": "https://ats.rippling.com/rippling/jobs/ca31b1fb-4c3a-4b06-ac01-3cc320dc456f"
-  },
-  {
-   "azienda": "Zendesk",
-   "titolo": "Commercial Account Executive UAE - Arabic Speaking",
-   "motivo": "Arabo",
-   "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Dublin-Ireland/Commercial-Account-Executive-UAE---Arabic-Speaking_R35998"
   },
   {
    "azienda": "Google",
@@ -373,6 +367,12 @@
   },
   {
    "azienda": "Stripe",
+   "titolo": "Account Executive, Startups (Grower - France)",
+   "motivo": "Francese",
+   "url": "https://stripe.com/jobs/search?gh_jid=8456595"
+  },
+  {
+   "azienda": "Stripe",
    "titolo": "Account Executive, Startups Platforms Scaled Grower (French fluency)",
    "motivo": "Francese",
    "url": "https://stripe.com/jobs/search?gh_jid=8119498"
@@ -514,18 +514,6 @@
    "titolo": "Sales Development Representative (Swedish Fluency)",
    "motivo": "Nordiche",
    "url": "https://stripe.com/jobs/search?gh_jid=8419418"
-  },
-  {
-   "azienda": "Workday",
-   "titolo": "Business Development Representative Nordics (Norwegian, Swedish or Danish)",
-   "motivo": "Nordiche",
-   "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/Ireland-Dublin/Corporate-Sales-Development-Nordics--Norwegian--Swedish---Dutch-_JR-0095228"
-  },
-  {
-   "azienda": "Zendesk",
-   "titolo": "SMB Account Executive (New Business) - Nordics",
-   "motivo": "Nordiche",
-   "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Dublin-Ireland/New-Business-Account-Executive_R35943"
   },
   {
    "azienda": "DocuSign",
@@ -882,12 +870,6 @@
    "url": "https://stripe.com/jobs/search?gh_jid=6570259"
   },
   {
-   "azienda": "TikTok",
-   "titolo": "SMB Strategic New Business Executive - DACH",
-   "motivo": "Tedesco",
-   "url": "https://lifeattiktok.com/search/7619017940667550005"
-  },
-  {
    "azienda": "Vanta",
    "titolo": "Account Executive, Early Stage - DACH",
    "motivo": "Tedesco",
@@ -900,28 +882,10 @@
    "url": "https://jobs.ashbyhq.com/vanta/cb338edc-a332-4f01-ab3f-b3e45ade44ba"
   },
   {
-   "azienda": "Zendesk",
-   "titolo": "Senior SMB Account Executive - German Speaking",
-   "motivo": "Tedesco",
-   "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Remote-Germany/Senior-SMB-Account-Executive_R35742"
-  },
-  {
-   "azienda": "DocuSign",
-   "titolo": "Enterprise Account Executive",
-   "motivo": "Tedesco (nel testo)",
-   "url": "https://careers.docusign.com/jobs/32840"
-  },
-  {
    "azienda": "Intercom",
    "titolo": "Sales Development Representative",
    "motivo": "Tedesco (nel testo)",
    "url": "https://job-boards.greenhouse.io/intercom/jobs/8383344"
-  },
-  {
-   "azienda": "Twilio",
-   "titolo": "Senior Strategic Account Executive (Central EMEA)",
-   "motivo": "Tedesco (nel testo)",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8405811"
   },
   {
    "azienda": "Twilio",
@@ -934,12 +898,6 @@
    "titolo": "Business Development Representative - South African Market",
    "motivo": "mercato Africa",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Business-Development-Representative---African-Market--Any-African-language-Speakers-_JR345317"
-  },
-  {
-   "azienda": "Zendesk",
-   "titolo": "Commercial Account Executive - South Africa",
-   "motivo": "mercato Africa",
-   "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Dublin-Ireland/Commercial-Account-Executive---South-Africa_R35999"
   },
   {
    "azienda": "Datadog",
@@ -1078,18 +1036,6 @@
    "titolo": "Account Executive, Early Stage - UK&I",
    "motivo": "mercato UK/Irlanda",
    "url": "https://jobs.ashbyhq.com/vanta/7e8b02ec-cf23-41de-87c7-3910459f34a2"
-  },
-  {
-   "azienda": "Zendesk",
-   "titolo": "SMB Account Executive, UKI",
-   "motivo": "mercato UK/Irlanda",
-   "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/London-United-Kingdom/New-Business-Account-Executive_R35938"
-  },
-  {
-   "azienda": "Zendesk",
-   "titolo": "Senior Commercial Account Executive, UKI",
-   "motivo": "mercato UK/Irlanda",
-   "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Dublin-Ireland/Senior-Commercial-Account-Executive--UKI---New-Business_R35408"
   },
   {
    "azienda": "MongoDB",
@@ -1369,6 +1315,21 @@
    "prima_vista": ""
   },
   {
+   "id": "Stripe|Account Executive, Fraud & Risk|Dublin",
+   "azienda": "Stripe",
+   "titolo": "Account Executive, Fraud & Risk",
+   "luogo": "Dublin",
+   "url": "https://stripe.com/jobs/search?gh_jid=8446427",
+   "descrizione": "Who we are\nAbout Stripe\nStripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.\nAbout the team\nProduct Sales is a team of deep functional and technical specialists who both lead and advise on deals for the most strategically important products in Stripe’s portfolio. Stripe is investing in building out its Fraud & Risk Product Sales team and as an Account Executive you will be a critical part of the team driving the growth of this product.\nWhat you’ll…",
+   "italiano": false,
+   "altre_lingue": [],
+   "stelle": 2,
+   "motivi": [
+    "Account Executive (+1)"
+   ],
+   "prima_vista": "2026-12-08"
+  },
+  {
    "id": "Salesforce|Sales Development Representative - Public Sector & NGO's|Ireland - Dublin",
    "azienda": "Salesforce",
    "titolo": "Sales Development Representative - Public Sector & NGO's",
@@ -1418,7 +1379,7 @@
    "azienda": "Fiserv",
    "titolo": "Inside Sales Executive",
    "luogo": "Dublin",
-   "url": "https://careers.fiserv.com/us/en/job/R-10407269",
+   "url": "https://careers.fiserv.com/us/en/job/R-10407270",
    "descrizione": "Take on the role of Inside Sales Executive and help drive new sales opportunities by building trusted client relationships and guiding businesses through modern payments solutions. Manage the sales process from outreach to deal closure, requiring strong consultative skills and a proactive approach. Ideal for candidates with experience in sales or client-facing roles.",
    "italiano": false,
    "altre_lingue": [],
@@ -1472,21 +1433,6 @@
     "Account Executive (+1)"
    ],
    "prima_vista": "2026-11-18"
-  },
-  {
-   "id": "Stripe|Account Executive, SMB Commercial - Existing Business|Dublin",
-   "azienda": "Stripe",
-   "titolo": "Account Executive, SMB Commercial - Existing Business",
-   "luogo": "Dublin",
-   "url": "https://stripe.com/jobs/search?gh_jid=8286655",
-   "descrizione": "Who we are\nAbout Stripe\nStripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.\nAbout the team\nBased in Dublin, this role is a central piece of our dedicated Irish team focused exclusively on accelerating domestic commerce across Ireland. You will act as a critical growth partner to an incredible portfolio of Irish brands across diverse sectors—helping them navigate scaling challenges, unlock product value, and expand both domestically and globally. If…",
-   "italiano": false,
-   "altre_lingue": [],
-   "stelle": 2,
-   "motivi": [
-    "Account Executive (+1)"
-   ],
-   "prima_vista": "2026-10-30"
   },
   {
    "id": "Rippling|Channel Sales Development Representative, Outbound|Dublin, Ireland",
@@ -1858,38 +1804,6 @@
    "titolo": "Senior SMB Account Executive - Core Platform - Central Market",
    "luogo": "Ireland - Dublin",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Senior-SMB-Account-Executive---Core-Platform---Central-Market_JR369803-3",
-   "descrizione": "",
-   "italiano": false,
-   "altre_lingue": [],
-   "stelle": 1,
-   "motivi": [
-    "Account Executive (+1)",
-    "AE senior/enterprise (-1)"
-   ],
-   "prima_vista": ""
-  },
-  {
-   "id": "PayPal|Senior Account Executive - SMB Outbound|Dublin, County Dublin, Ireland",
-   "azienda": "PayPal",
-   "titolo": "Senior Account Executive - SMB Outbound",
-   "luogo": "Dublin, County Dublin, Ireland",
-   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Dublin-County-Dublin-Ireland/Senior-Account-Executive---SMB-Outbound_R0137533-1",
-   "descrizione": "",
-   "italiano": false,
-   "altre_lingue": [],
-   "stelle": 1,
-   "motivi": [
-    "Account Executive (+1)",
-    "AE senior/enterprise (-1)"
-   ],
-   "prima_vista": ""
-  },
-  {
-   "id": "Zendesk|Senior Commercial Account Executive|Dublin + altre sedi (2 Locations)",
-   "azienda": "Zendesk",
-   "titolo": "Senior Commercial Account Executive",
-   "luogo": "Dublin + altre sedi (2 Locations)",
-   "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/London-United-Kingdom/Senior-Commercial-Account-Executive_R35644",
    "descrizione": "",
    "italiano": false,
    "altre_lingue": [],
