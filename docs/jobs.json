@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-10T21:47+00:00",
- "fonti_lette": 68,
+ "aggiornato": "2026-12-11T22:44+00:00",
+ "fonti_lette": 69,
  "fonti_totali": 83,
  "aziende_lette": [
   "Abnormal Security",
@@ -42,6 +42,7 @@
   "Okta",
   "OpenAI",
   "Oracle",
+  "PayPal",
   "Payoneer",
   "Pinterest",
   "Pipedrive",
@@ -80,8 +81,7 @@
   "FIS: errore lettura (JSONDecodeError)",
   "Guidewire Software: errore lettura (JSONDecodeError)",
   "Hewlett Packard Enterprise: errore lettura (JSONDecodeError)",
-  "LetsGetChecked: errore lettura (JSONDecodeError)",
-  "PayPal: errore lettura (JSONDecodeError)",
+  "LetsGetChecked: errore lettura (ValueError)",
   "Proofpoint: errore lettura (JSONDecodeError)",
   "Red Hat: errore lettura (JSONDecodeError)",
   "Sprinklr: errore lettura (JSONDecodeError)",
@@ -181,6 +181,12 @@
   },
   {
    "azienda": "Stripe",
+   "titolo": "Account Executive, Existing Business (Central Eastern Europe)",
+   "motivo": "CEE/Est",
+   "url": "https://stripe.com/jobs/search?gh_jid=8119697"
+  },
+  {
+   "azienda": "Stripe",
    "titolo": "Account Executive, Funded Startups (CEE)",
    "motivo": "CEE/Est",
    "url": "https://stripe.com/jobs/search?gh_jid=8392755"
@@ -238,12 +244,6 @@
    "titolo": "Commercial Account Executive - France",
    "motivo": "Francese",
    "url": "https://careers.datadoghq.com/detail/8418996/?gh_jid=8418996"
-  },
-  {
-   "azienda": "DocuSign",
-   "titolo": "Account Executive, Small to Medium Business - French Market",
-   "motivo": "Francese",
-   "url": "https://careers.docusign.com/jobs/31026"
   },
   {
    "azienda": "DocuSign",
@@ -322,12 +322,6 @@
    "titolo": "Territory Account Executive - French speaking",
    "motivo": "Francese",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Territory-Account-Executive---French-speaking_JR351018"
-  },
-  {
-   "azienda": "Stripe",
-   "titolo": "Account Executive - Funded Startups - French",
-   "motivo": "Francese",
-   "url": "https://stripe.com/jobs/search?gh_jid=8328116"
   },
   {
    "azienda": "Stripe",
@@ -531,7 +525,7 @@
    "azienda": "Okta",
    "titolo": "Business Development Representative - Dutch",
    "motivo": "Olandese",
-   "url": "https://www.okta.com/company/careers/opportunity/8336713?gh_jid=8336713"
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8336713"
   },
   {
    "azienda": "Qualtrics",
@@ -676,12 +670,6 @@
    "titolo": "Account Executive, SMB, Velocity Hunter, Spanish speaking",
    "motivo": "Spagnolo",
    "url": "https://stripe.com/jobs/search?gh_jid=8318707"
-  },
-  {
-   "azienda": "DocuSign",
-   "titolo": "Enterprise Account Executive",
-   "motivo": "Spagnolo (nel testo)",
-   "url": "https://careers.docusign.com/jobs/30301"
   },
   {
    "azienda": "Twilio",
@@ -874,6 +862,12 @@
    "titolo": "Senior Commercial Account Executive (UKI)",
    "motivo": "mercato UK/Irlanda",
    "url": "https://careers.datadoghq.com/detail/8336757/?gh_jid=8336757"
+  },
+  {
+   "azienda": "DocuSign",
+   "titolo": "Account Executive, Commercial - UK Market",
+   "motivo": "mercato UK/Irlanda",
+   "url": "https://careers.docusign.com/jobs/34257"
   },
   {
    "azienda": "Gong",
@@ -1190,6 +1184,22 @@
     "ruolo SDR/BDR (+1)"
    ],
    "prima_vista": ""
+  },
+  {
+   "id": "DocuSign|Account Executive, Small to Medium Business - Emerging Markets|Dublin, Ireland",
+   "azienda": "DocuSign",
+   "titolo": "Account Executive, Small to Medium Business - Emerging Markets",
+   "luogo": "Dublin, Ireland",
+   "url": "https://careers.docusign.com/jobs/31122",
+   "descrizione": "Company Overview Docusign brings agreements to life. More than 1.8 million customers and more than a billion people in over 180 countries use Docusign solutions to accelerate the process of doing business and simplify people’s lives. With intelligent agreement management, Docusign unleashes business-critical data that is trapped inside of documents. Until now, these were disconnected from business systems of record, costing businesses time, money, and opportunity. Using the Docusign AI-native IAM platform, companies can create, commit, and manage agreements with solutions created by the #1 company in e-signature and contract lifecycle management (CLM). What you'll do As an SMB Account Executive at Docusign, you will drive revenue growth and market expansion across small and medium-sized businesses. This role requires a dynamic, adaptable sales professional who can seamlessly balance…",
+   "italiano": true,
+   "altre_lingue": [],
+   "stelle": 4,
+   "motivi": [
+    "italiano nel testo (+2)",
+    "Account Executive (+1)"
+   ],
+   "prima_vista": "2026-12-11"
   },
   {
    "id": "Notion|Business Development Representative, MEDIT|Dublin, Ireland",
@@ -1626,6 +1636,22 @@
    "titolo": "Senior SMB Account Executive - Core Platform - Central Market",
    "luogo": "Ireland - Dublin",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Senior-SMB-Account-Executive---Core-Platform---Central-Market_JR369803-3",
+   "descrizione": "",
+   "italiano": false,
+   "altre_lingue": [],
+   "stelle": 1,
+   "motivi": [
+    "Account Executive (+1)",
+    "AE senior/enterprise (-1)"
+   ],
+   "prima_vista": ""
+  },
+  {
+   "id": "PayPal|Senior Account Executive - SMB Outbound|Dublin, County Dublin, Ireland",
+   "azienda": "PayPal",
+   "titolo": "Senior Account Executive - SMB Outbound",
+   "luogo": "Dublin, County Dublin, Ireland",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Dublin-County-Dublin-Ireland/Senior-Account-Executive---SMB-Outbound_R0137533-1",
    "descrizione": "",
    "italiano": false,
    "altre_lingue": [],
