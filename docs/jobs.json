@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-16T01:49+00:00",
- "fonti_lette": 70,
+ "aggiornato": "2026-12-16T16:36+00:00",
+ "fonti_lette": 82,
  "fonti_totali": 83,
  "aziende_lette": [
   "Abnormal Security",
@@ -12,7 +12,9 @@
   "Asana",
   "CarTrawler",
   "Circle",
+  "Cisco",
   "Coinbase",
+  "CrowdStrike",
   "Databricks",
   "Datadog",
   "DocuSign",
@@ -20,6 +22,8 @@
   "Dun & Bradstreet",
   "Elastic",
   "Ericsson",
+  "Etsy",
+  "FIS",
   "Fenergo",
   "Fiserv",
   "Flipdish",
@@ -27,6 +31,8 @@
   "GitLab",
   "Gong",
   "Google",
+  "Guidewire Software",
+  "Hewlett Packard Enterprise",
   "HubSpot",
   "Huntress",
   "IBM",
@@ -43,15 +49,19 @@
   "Okta",
   "OpenAI",
   "Oracle",
+  "PayPal",
   "Payoneer",
   "Pinterest",
   "Pipedrive",
+  "Proofpoint",
   "Qualtrics",
+  "Red Hat",
   "Rippling",
   "Salesforce",
   "ServiceNow",
   "Sitecore",
   "Snowflake",
+  "Sprinklr",
   "Squarespace",
   "Stripe",
   "SumUp",
@@ -69,25 +79,15 @@
   "Wayflyer",
   "Wix",
   "Wiz",
+  "Workday",
   "Workhuman",
+  "Workvivo / Zoom",
   "X (ex Twitter)",
   "Zendesk",
   "ZoomInfo"
  ],
  "problemi": [
-  "Cisco: errore lettura (JSONDecodeError)",
-  "CrowdStrike: errore lettura (JSONDecodeError)",
-  "Etsy: errore lettura (JSONDecodeError)",
-  "FIS: errore lettura (JSONDecodeError)",
-  "Guidewire Software: errore lettura (JSONDecodeError)",
-  "Hewlett Packard Enterprise: errore lettura (JSONDecodeError)",
-  "LetsGetChecked: errore lettura (JSONDecodeError)",
-  "PayPal: errore lettura (JSONDecodeError)",
-  "Proofpoint: errore lettura (JSONDecodeError)",
-  "Red Hat: errore lettura (JSONDecodeError)",
-  "Sprinklr: errore lettura (JSONDecodeError)",
-  "Workday: errore lettura (JSONDecodeError)",
-  "Workvivo / Zoom: errore lettura (JSONDecodeError)"
+  "LetsGetChecked: errore lettura (ValueError)"
  ],
  "pesi": {
   "base": 1,
@@ -882,6 +882,12 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8405815"
   },
   {
+   "azienda": "Datadog",
+   "titolo": "Sales Development Representative (Africa)",
+   "motivo": "mercato Africa",
+   "url": "https://careers.datadoghq.com/detail/8484550/?gh_jid=8484550"
+  },
+  {
    "azienda": "Salesforce",
    "titolo": "Business Development Representative - South African Market",
    "motivo": "mercato Africa",
@@ -895,6 +901,12 @@
   },
   {
    "azienda": "Datadog",
+   "titolo": "Sales Development Representative (UKI)",
+   "motivo": "mercato UK/Irlanda",
+   "url": "https://careers.datadoghq.com/detail/7016097/?gh_jid=7016097"
+  },
+  {
+   "azienda": "Datadog",
    "titolo": "Senior Commercial Account Executive (UKI)",
    "motivo": "mercato UK/Irlanda",
    "url": "https://careers.datadoghq.com/detail/8336757/?gh_jid=8336757"
@@ -904,6 +916,12 @@
    "titolo": "Account Executive, Commercial - UK Market",
    "motivo": "mercato UK/Irlanda",
    "url": "https://careers.docusign.com/jobs/34257"
+  },
+  {
+   "azienda": "DocuSign",
+   "titolo": "Account Executive, Small to Medium Business - UK Market",
+   "motivo": "mercato UK/Irlanda",
+   "url": "https://careers.docusign.com/jobs/33564"
   },
   {
    "azienda": "Gong",
@@ -1332,7 +1350,7 @@
    "azienda": "Fiserv",
    "titolo": "Inside Sales Executive",
    "luogo": "Dublin",
-   "url": "https://careers.fiserv.com/us/en/job/R-10407269",
+   "url": "https://careers.fiserv.com/us/en/job/R-10407270",
    "descrizione": "Take on the role of Inside Sales Executive and help drive new sales opportunities by building trusted client relationships and guiding businesses through modern payments solutions. Manage the sales process from outreach to deal closure, requiring strong consultative skills and a proactive approach. Ideal for candidates with experience in sales or client-facing roles.",
    "italiano": false,
    "altre_lingue": [],
@@ -1583,6 +1601,21 @@
    "prima_vista": ""
   },
   {
+   "id": "Cisco|Portfolio Account Executive - Ireland|Dublin + altre sedi (3 Locations)",
+   "azienda": "Cisco",
+   "titolo": "Portfolio Account Executive - Ireland",
+   "luogo": "Dublin + altre sedi (3 Locations)",
+   "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Dublin-Ireland/Portfolio-Account-Executive---Ireland_2028264-1",
+   "descrizione": "",
+   "italiano": false,
+   "altre_lingue": [],
+   "stelle": 2,
+   "motivi": [
+    "Account Executive (+1)"
+   ],
+   "prima_vista": ""
+  },
+  {
    "id": "Oracle|Senior Account Executive – Fusion Applications, Life Sciences|Ireland",
    "azienda": "Oracle",
    "titolo": "Senior Account Executive – Fusion Applications, Life Sciences",
@@ -1668,6 +1701,22 @@
    "titolo": "Senior SMB Account Executive - Core Platform - Central Market",
    "luogo": "Ireland - Dublin",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Senior-SMB-Account-Executive---Core-Platform---Central-Market_JR369803-3",
+   "descrizione": "",
+   "italiano": false,
+   "altre_lingue": [],
+   "stelle": 1,
+   "motivi": [
+    "Account Executive (+1)",
+    "AE senior/enterprise (-1)"
+   ],
+   "prima_vista": ""
+  },
+  {
+   "id": "PayPal|Senior Account Executive - SMB Outbound|Dublin, County Dublin, Ireland",
+   "azienda": "PayPal",
+   "titolo": "Senior Account Executive - SMB Outbound",
+   "luogo": "Dublin, County Dublin, Ireland",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Dublin-County-Dublin-Ireland/Senior-Account-Executive---SMB-Outbound_R0137533-1",
    "descrizione": "",
    "italiano": false,
    "altre_lingue": [],
