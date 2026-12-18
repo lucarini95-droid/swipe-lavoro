@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-17T19:32+00:00",
- "fonti_lette": 67,
+ "aggiornato": "2026-12-18T11:54+00:00",
+ "fonti_lette": 66,
  "fonti_totali": 83,
  "aziende_lette": [
   "Abnormal Security",
@@ -67,7 +67,6 @@
   "Wix",
   "Wiz",
   "Workhuman",
-  "Workvivo / Zoom",
   "X (ex Twitter)",
   "ZoomInfo"
  ],
@@ -87,6 +86,7 @@
   "Red Hat: errore lettura (JSONDecodeError)",
   "Sprinklr: errore lettura (JSONDecodeError)",
   "Workday: errore lettura (JSONDecodeError)",
+  "Workvivo / Zoom: errore lettura (JSONDecodeError)",
   "Zendesk: errore lettura (JSONDecodeError)"
  ],
  "pesi": {
@@ -118,12 +118,6 @@
    "titolo": "Account Executive, Global - MENA",
    "motivo": "Arabo",
    "url": "https://ats.rippling.com/rippling/jobs/ca31b1fb-4c3a-4b06-ac01-3cc320dc456f"
-  },
-  {
-   "azienda": "Google",
-   "titolo": "Account Executive, EMEA Apps, New Business (Russian, English)",
-   "motivo": "CEE/Est",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/101890478001005254"
   },
   {
    "azienda": "Salesforce",
@@ -708,6 +702,12 @@
    "url": "https://job-boards.greenhouse.io/intercom/jobs/8484843"
   },
   {
+   "azienda": "Intercom",
+   "titolo": "Sales Development Representative - German Speaking",
+   "motivo": "Tedesco",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8487195"
+  },
+  {
    "azienda": "Klaviyo",
    "titolo": "Outbound Business Development Representative - DACH Enterprise",
    "motivo": "Tedesco",
@@ -786,12 +786,6 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8286685"
   },
   {
-   "azienda": "Stripe",
-   "titolo": "Sales Development Representative (German Fluency)",
-   "motivo": "Tedesco",
-   "url": "https://stripe.com/jobs/search?gh_jid=6570259"
-  },
-  {
    "azienda": "Vanta",
    "titolo": "Account Executive, Early Stage - DACH",
    "motivo": "Tedesco",
@@ -832,12 +826,6 @@
    "titolo": "Business Development Representative - South African Market",
    "motivo": "mercato Africa",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Business-Development-Representative---African-Market--Any-African-language-Speakers-_JR345317"
-  },
-  {
-   "azienda": "Datadog",
-   "titolo": "Sales Development Representative (UKI)",
-   "motivo": "mercato UK/Irlanda",
-   "url": "https://careers.datadoghq.com/detail/7016097/?gh_jid=7016097"
   },
   {
    "azienda": "Datadog",
@@ -1168,6 +1156,21 @@
    "prima_vista": ""
   },
   {
+   "id": "Salesforce|Cloud Account Executive - Tableau|Ireland - Dublin",
+   "azienda": "Salesforce",
+   "titolo": "Cloud Account Executive - Tableau",
+   "luogo": "Ireland - Dublin",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Cloud-Account-Executive---Tableau_JR373018",
+   "descrizione": "",
+   "italiano": false,
+   "altre_lingue": [],
+   "stelle": 2,
+   "motivi": [
+    "Account Executive (+1)"
+   ],
+   "prima_vista": "2026-12-18"
+  },
+  {
    "id": "Microsoft|Digital Account Executive|Ireland, Dublin, Dublin",
    "azienda": "Microsoft",
    "titolo": "Digital Account Executive",
@@ -1209,21 +1212,6 @@
    "stelle": 2,
    "motivi": [
     "Account Executive (+1)"
-   ],
-   "prima_vista": "2026-12-17"
-  },
-  {
-   "id": "Salesforce|Business Development Rep|Ireland - Dublin",
-   "azienda": "Salesforce",
-   "titolo": "Business Development Rep",
-   "luogo": "Ireland - Dublin",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Business-Development-Rep_JR372414",
-   "descrizione": "",
-   "italiano": false,
-   "altre_lingue": [],
-   "stelle": 2,
-   "motivi": [
-    "ruolo SDR/BDR (+1)"
    ],
    "prima_vista": "2026-12-17"
   },
@@ -1277,7 +1265,7 @@
    "azienda": "Fiserv",
    "titolo": "Inside Sales Executive",
    "luogo": "Dublin",
-   "url": "https://careers.fiserv.com/us/en/job/R-10407269",
+   "url": "https://careers.fiserv.com/us/en/job/R-10407270",
    "descrizione": "Take on the role of Inside Sales Executive and help drive new sales opportunities by building trusted client relationships and guiding businesses through modern payments solutions. Manage the sales process from outreach to deal closure, requiring strong consultative skills and a proactive approach. Ideal for candidates with experience in sales or client-facing roles.",
    "italiano": false,
    "altre_lingue": [],
