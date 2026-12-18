@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-18T11:54+00:00",
- "fonti_lette": 66,
+ "aggiornato": "2026-12-18T19:28+00:00",
+ "fonti_lette": 67,
  "fonti_totali": 83,
  "aziende_lette": [
   "Abnormal Security",
@@ -18,6 +18,7 @@
   "Dun & Bradstreet",
   "Elastic",
   "Ericsson",
+  "Etsy",
   "Fenergo",
   "Fiserv",
   "Flipdish",
@@ -75,7 +76,6 @@
   "Cisco: errore lettura (JSONDecodeError)",
   "CrowdStrike: errore lettura (JSONDecodeError)",
   "DocuSign: errore lettura (ConnectTimeout)",
-  "Etsy: errore lettura (JSONDecodeError)",
   "FIS: errore lettura (JSONDecodeError)",
   "Guidewire Software: errore lettura (JSONDecodeError)",
   "Hewlett Packard Enterprise: errore lettura (JSONDecodeError)",
@@ -408,12 +408,6 @@
    "url": "https://jobs.ashbyhq.com/notion/a13fa271-f819-4421-b5fa-a9777672758e"
   },
   {
-   "azienda": "Qualtrics",
-   "titolo": "Account Executive - Nordics",
-   "motivo": "Nordiche",
-   "url": "https://www.qualtrics.com/careers/us/en/job/8355360?gh_jid=8355360"
-  },
-  {
    "azienda": "Rippling",
    "titolo": "Account Executive, Global Payroll - Nordics",
    "motivo": "Nordiche",
@@ -732,12 +726,6 @@
    "url": "https://jobs.ashbyhq.com/notion/d0b9e586-bdf9-4df2-a512-371a6492b2d9"
   },
   {
-   "azienda": "Qualtrics",
-   "titolo": "Account Executive - DACH",
-   "motivo": "Tedesco",
-   "url": "https://www.qualtrics.com/careers/us/en/job/8441960?gh_jid=8441960"
-  },
-  {
    "azienda": "Rippling",
    "titolo": "Business Development Representative, Outbound (German speaking)",
    "motivo": "Tedesco",
@@ -804,12 +792,6 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5496910008"
   },
   {
-   "azienda": "Intercom",
-   "titolo": "Sales Development Representative",
-   "motivo": "Tedesco (nel testo)",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8383344"
-  },
-  {
    "azienda": "Twilio",
    "titolo": "Strategic Account Executive 3 (Central EMEA)",
    "motivo": "Tedesco (nel testo)",
@@ -862,12 +844,6 @@
    "titolo": "Business Development Representative, UKI",
    "motivo": "mercato UK/Irlanda",
    "url": "https://jobs.ashbyhq.com/notion/f14ce537-e859-4f1d-bcd5-d12cdfe9c05d"
-  },
-  {
-   "azienda": "Qualtrics",
-   "titolo": "Account Executive - UKI",
-   "motivo": "mercato UK/Irlanda",
-   "url": "https://www.qualtrics.com/careers/us/en/job/8441946?gh_jid=8441946"
   },
   {
    "azienda": "Rippling",
@@ -1001,7 +977,7 @@
    "titolo": "Account Executive, Commercial (Italian)",
    "luogo": "Dublin, Ireland",
    "url": "https://job-boards.greenhouse.io/intercom/jobs/8412083",
-   "descrizione": "Fin, now part of Salesforce, is on a mission to help businesses provide perfect customer experiences.\nOur AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journey, from service, to sales, to ecommerce. Powered by our own AI models, Fin resolves complex customer issues end-to-end across every channel, with minimal set-up and integration. Fin can also be combined with our natively integrated Intercom help desk, giving modern support teams one single system.\nTogether with Salesforce, the #1 AI CRM, where humans with agents drive customer success, we're building the future of customer experience. Here, ambition meets action. Tech meets trust. And innovation isn't a buzzword, it's a way of life. The world of work as we know it is changing, and we're looking for Trailblazers…",
+   "descrizione": "Fin, now part of Salesforce, is on a mission to help businesses provide perfect customer experiences.\nOur AI Agent Fin is the highest-performing AI Customer Agent on the market today, enabling businesses to deliver impeccable, always-on customer support across the customer journey, from service, to sales, to ecommerce. Powered by our own AI models, Fin resolves complex customer issues end-to-end across every channel, with minimal set-up and integration. Fin can also be combined with our natively integrated Intercom help desk, giving modern support teams one single system.\nTogether with Salesforce, the #1 AI CRM, where humans with agents drive customer success, we’re building the future of customer experience. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword, it’s a way of life. The world of work as we know it is changing, and we’re looking for Trailblazers…",
    "italiano": true,
    "altre_lingue": [],
    "stelle": 5,
@@ -1171,6 +1147,21 @@
    "prima_vista": "2026-12-18"
   },
   {
+   "id": "Wayflyer|Account Executive|Dublin",
+   "azienda": "Wayflyer",
+   "titolo": "Account Executive",
+   "luogo": "Dublin",
+   "url": "https://jobs.ashbyhq.com/wayflyer/23335cf0-8d8d-4dd1-98af-2ce67b06deb7",
+   "descrizione": "About Wayflyer\nToday's small businesses need a capital provider that keeps pace with their growth ambitions. Traditional financing options are slow, cumbersome and often out of reach. That's why we built Wayflyer.\nOur technology allows us to assess businesses in minutes, generate financing offers that reflect their growth potential and send funds in as little as 24 hours. To date, we've deployed over $6bn to thousands of businesses worldwide, backed by Tier 1 banks like J.P. Morgan.\nYou'll be collaborating with ambitious colleagues from around the world. We have offices in Dublin, London, New York, Charlotte, Berlin and Sydney.\nThe challenge\nThere are thousands of businesses globally growing fast and hitting the same wall - they need capital, and traditional lenders are too slow, too rigid, or simply not interested. We've already deployed over $6bn to growing businesses like these. The…",
+   "italiano": false,
+   "altre_lingue": [],
+   "stelle": 2,
+   "motivi": [
+    "Account Executive (+1)"
+   ],
+   "prima_vista": "2026-12-18"
+  },
+  {
    "id": "Microsoft|Digital Account Executive|Ireland, Dublin, Dublin",
    "azienda": "Microsoft",
    "titolo": "Digital Account Executive",
@@ -1265,8 +1256,8 @@
    "azienda": "Fiserv",
    "titolo": "Inside Sales Executive",
    "luogo": "Dublin",
-   "url": "https://careers.fiserv.com/us/en/job/R-10407270",
-   "descrizione": "Take on the role of Inside Sales Executive and help drive new sales opportunities by building trusted client relationships and guiding businesses through modern payments solutions. Manage the sales process from outreach to deal closure, requiring strong consultative skills and a proactive approach. Ideal for candidates with experience in sales or client-facing roles.",
+   "url": "https://careers.fiserv.com/us/en/job/R-10407261",
+   "descrizione": "Join us as an Inside Sales Executive, where you will identify growth opportunities, build trusted client relationships, and help businesses adopt modern payments solutions. Manage the sales process from outreach to deal closure, focusing on measurable client value. Ideal for candidates with strong consultative sales skills and a proactive, solutions-focused approach.",
    "italiano": false,
    "altre_lingue": [],
    "stelle": 2,
