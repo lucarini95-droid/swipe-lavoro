@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-20T19:01+00:00",
- "fonti_lette": 66,
+ "aggiornato": "2026-12-21T14:00+00:00",
+ "fonti_lette": 69,
  "fonti_totali": 83,
  "aziende_lette": [
   "Abnormal Security",
@@ -11,6 +11,7 @@
   "Anthropic",
   "Asana",
   "CarTrawler",
+  "Cisco",
   "Coinbase",
   "Databricks",
   "Datadog",
@@ -18,6 +19,7 @@
   "Dun & Bradstreet",
   "Elastic",
   "Ericsson",
+  "FIS",
   "Fenergo",
   "Fiserv",
   "Flipdish",
@@ -66,17 +68,16 @@
   "Wayflyer",
   "Wix",
   "Wiz",
+  "Workday",
   "Workhuman",
   "X (ex Twitter)",
   "ZoomInfo"
  ],
  "problemi": [
   "Circle: errore lettura (JSONDecodeError)",
-  "Cisco: errore lettura (JSONDecodeError)",
   "CrowdStrike: errore lettura (JSONDecodeError)",
   "DocuSign: errore lettura (ConnectTimeout)",
   "Etsy: errore lettura (JSONDecodeError)",
-  "FIS: errore lettura (JSONDecodeError)",
   "Guidewire Software: errore lettura (JSONDecodeError)",
   "Hewlett Packard Enterprise: errore lettura (JSONDecodeError)",
   "LetsGetChecked: errore lettura (JSONDecodeError)",
@@ -85,7 +86,6 @@
   "Proofpoint: errore lettura (JSONDecodeError)",
   "Red Hat: errore lettura (JSONDecodeError)",
   "Sprinklr: errore lettura (JSONDecodeError)",
-  "Workday: errore lettura (JSONDecodeError)",
   "Workvivo / Zoom: errore lettura (JSONDecodeError)",
   "Zendesk: errore lettura (JSONDecodeError)"
  ],
@@ -118,12 +118,6 @@
    "titolo": "Account Executive, Global - MENA",
    "motivo": "Arabo",
    "url": "https://ats.rippling.com/rippling/jobs/ca31b1fb-4c3a-4b06-ac01-3cc320dc456f"
-  },
-  {
-   "azienda": "Salesforce",
-   "titolo": "Account Executive - SMB - Hungarian Market",
-   "motivo": "CEE/Est",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Account-Executive---SMB-Eastern-Europe---Hungarian-speaker_JR360478"
   },
   {
    "azienda": "Salesforce",
@@ -249,13 +243,13 @@
    "azienda": "Intercom",
    "titolo": "Account Executive, Commercial (French)",
    "motivo": "Francese",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8213502"
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8505942"
   },
   {
    "azienda": "Intercom",
-   "titolo": "Account Executive, MidMarket (French)",
+   "titolo": "Account Executive, Commercial (French)",
    "motivo": "Francese",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8213547"
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8213502"
   },
   {
    "azienda": "Intercom",
@@ -559,12 +553,6 @@
   },
   {
    "azienda": "Salesforce",
-   "titolo": "Sales Development Representative - Dutch Speaking",
-   "motivo": "Olandese",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Sales-Development-Representative---BNL-Market_JR367859"
-  },
-  {
-   "azienda": "Salesforce",
    "titolo": "Small Business Account Executive - Core Platform - Netherlands Market (Dutch Fluent)",
    "motivo": "Olandese",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Small-Business-Account-Executive---Core-Platform---Netherlands-Market--Dutch-Fluent-_JR366291"
@@ -580,12 +568,6 @@
    "titolo": "Sales Development Representative (Dutch Fluency)",
    "motivo": "Olandese",
    "url": "https://stripe.com/jobs/search?gh_jid=8414067"
-  },
-  {
-   "azienda": "Klaviyo",
-   "titolo": "Customer Growth Account Executive - Eastern Europe",
-   "motivo": "Polacco (nel testo)",
-   "url": "https://www.klaviyo.com/careers/jobs/8215617003?gh_jid=8215617003"
   },
   {
    "azienda": "Salesforce",
@@ -676,18 +658,6 @@
    "titolo": "Commercial Account Executive, DACH",
    "motivo": "Tedesco",
    "url": "https://job-boards.greenhouse.io/gongio/jobs/4594118006"
-  },
-  {
-   "azienda": "Intercom",
-   "titolo": "Account Executive, Commercial (German)",
-   "motivo": "Tedesco",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8366639"
-  },
-  {
-   "azienda": "Intercom",
-   "titolo": "Account Executive, MidMarket (German)",
-   "motivo": "Tedesco",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8213532"
   },
   {
    "azienda": "Intercom",
@@ -811,9 +781,9 @@
   },
   {
    "azienda": "Datadog",
-   "titolo": "Senior Commercial Account Executive (UKI)",
+   "titolo": "Sales Development Representative (UKI)",
    "motivo": "mercato UK/Irlanda",
-   "url": "https://careers.datadoghq.com/detail/8336757/?gh_jid=8336757"
+   "url": "https://careers.datadoghq.com/detail/7016097/?gh_jid=7016097"
   },
   {
    "azienda": "Gong",
@@ -1004,22 +974,6 @@
    "prima_vista": "2026-11-02"
   },
   {
-   "id": "Klaviyo|Account Executive Commercial, Italian Speaker|Dublin, IE",
-   "azienda": "Klaviyo",
-   "titolo": "Account Executive Commercial, Italian Speaker",
-   "luogo": "Dublin, IE",
-   "url": "https://www.klaviyo.com/careers/jobs/8033173003?gh_jid=8033173003",
-   "descrizione": "At Klaviyo, we value the unique backgrounds, experiences and perspectives each Klaviyo (we call ourselves Klaviyos) brings to our workplace each and every day. We believe everyone deserves a fair shot at success and appreciate the experiences each person brings beyond the traditional job requirements. If you’re a close but not exact match with the description, we hope you’ll still consider applying. Want to learn more about life at Klaviyo? Visit klaviyo.com/careers to see how we empower creators to own their own destiny.\nAccount Executives at Klaviyo are given a tremendous opportunity to have a huge impact on Klaviyo’s prospects, on Klaviyo’s trajectory and as a result, on themselves. At Klaviyo, AEs pride themselves on being product experts who focus on closing deals the right way with the right customers whom they set up for success.\nAEs at Klaviyo run the entire sales cycle from…",
-   "italiano": true,
-   "altre_lingue": [],
-   "stelle": 5,
-   "motivi": [
-    "italiano nel titolo (+3)",
-    "Account Executive (+1)"
-   ],
-   "prima_vista": "2026-10-28"
-  },
-  {
    "id": "Salesforce|Account Executive - Marketing Cloud - Italian Market|Ireland - Dublin",
    "azienda": "Salesforce",
    "titolo": "Account Executive - Marketing Cloud - Italian Market",
@@ -1182,21 +1136,6 @@
    "titolo": "Cloud Account Executive 8",
    "luogo": "Ireland - Dublin",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Cloud-Account-Executive-8_JR372419",
-   "descrizione": "",
-   "italiano": false,
-   "altre_lingue": [],
-   "stelle": 2,
-   "motivi": [
-    "Account Executive (+1)"
-   ],
-   "prima_vista": "2026-12-17"
-  },
-  {
-   "id": "Salesforce|Cloud Account Executive 6|Ireland - Dublin",
-   "azienda": "Salesforce",
-   "titolo": "Cloud Account Executive 6",
-   "luogo": "Ireland - Dublin",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Cloud-Account-Executive-6_JR372416",
    "descrizione": "",
    "italiano": false,
    "altre_lingue": [],
@@ -1497,6 +1436,21 @@
    "titolo": "Cloud Account Executive",
    "luogo": "Ireland - Dublin",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Cloud-Account-Executive_JR354385",
+   "descrizione": "",
+   "italiano": false,
+   "altre_lingue": [],
+   "stelle": 2,
+   "motivi": [
+    "Account Executive (+1)"
+   ],
+   "prima_vista": ""
+  },
+  {
+   "id": "Cisco|Portfolio Account Executive - Ireland|Dublin + altre sedi (3 Locations)",
+   "azienda": "Cisco",
+   "titolo": "Portfolio Account Executive - Ireland",
+   "luogo": "Dublin + altre sedi (3 Locations)",
+   "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Dublin-Ireland/Portfolio-Account-Executive---Ireland_2028264-1",
    "descrizione": "",
    "italiano": false,
    "altre_lingue": [],
