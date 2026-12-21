@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-21T14:00+00:00",
- "fonti_lette": 69,
+ "aggiornato": "2026-12-21T22:20+00:00",
+ "fonti_lette": 66,
  "fonti_totali": 83,
  "aziende_lette": [
   "Abnormal Security",
@@ -11,7 +11,6 @@
   "Anthropic",
   "Asana",
   "CarTrawler",
-  "Cisco",
   "Coinbase",
   "Databricks",
   "Datadog",
@@ -19,7 +18,6 @@
   "Dun & Bradstreet",
   "Elastic",
   "Ericsson",
-  "FIS",
   "Fenergo",
   "Fiserv",
   "Flipdish",
@@ -68,16 +66,17 @@
   "Wayflyer",
   "Wix",
   "Wiz",
-  "Workday",
   "Workhuman",
   "X (ex Twitter)",
   "ZoomInfo"
  ],
  "problemi": [
   "Circle: errore lettura (JSONDecodeError)",
+  "Cisco: errore lettura (JSONDecodeError)",
   "CrowdStrike: errore lettura (JSONDecodeError)",
-  "DocuSign: errore lettura (ConnectTimeout)",
+  "DocuSign: errore lettura (JSONDecodeError)",
   "Etsy: errore lettura (JSONDecodeError)",
+  "FIS: errore lettura (JSONDecodeError)",
   "Guidewire Software: errore lettura (JSONDecodeError)",
   "Hewlett Packard Enterprise: errore lettura (JSONDecodeError)",
   "LetsGetChecked: errore lettura (JSONDecodeError)",
@@ -86,6 +85,7 @@
   "Proofpoint: errore lettura (JSONDecodeError)",
   "Red Hat: errore lettura (JSONDecodeError)",
   "Sprinklr: errore lettura (JSONDecodeError)",
+  "Workday: errore lettura (JSONDecodeError)",
   "Workvivo / Zoom: errore lettura (JSONDecodeError)",
   "Zendesk: errore lettura (JSONDecodeError)"
  ],
@@ -588,12 +588,6 @@
    "url": "https://www.google.com/about/careers/applications/jobs/results/86848217261449926"
   },
   {
-   "azienda": "Google",
-   "titolo": "Senior Account Executive, New Business Sales, Spain (English, Spanish)",
-   "motivo": "Spagnolo",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/82384381515047622"
-  },
-  {
    "azienda": "Intercom",
    "titolo": "Account Executive, Commercial (Spanish)",
    "motivo": "Spagnolo",
@@ -778,12 +772,6 @@
    "titolo": "Business Development Representative - South African Market",
    "motivo": "mercato Africa",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Business-Development-Representative---African-Market--Any-African-language-Speakers-_JR345317"
-  },
-  {
-   "azienda": "Datadog",
-   "titolo": "Sales Development Representative (UKI)",
-   "motivo": "mercato UK/Irlanda",
-   "url": "https://careers.datadoghq.com/detail/7016097/?gh_jid=7016097"
   },
   {
    "azienda": "Gong",
@@ -1054,6 +1042,22 @@
    "prima_vista": "2026-11-06"
   },
   {
+   "id": "Google|Account Executive, New Business Sales, Northern Europe (Multiple Languages)|Dublin, Ireland",
+   "azienda": "Google",
+   "titolo": "Account Executive, New Business Sales, Northern Europe (Multiple Languages)",
+   "luogo": "Dublin, Ireland",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/95763379662004934",
+   "descrizione": "",
+   "italiano": false,
+   "altre_lingue": [],
+   "stelle": 3,
+   "motivi": [
+    "Account Executive (+1)",
+    "mercato europeo/internazionale (+1)"
+   ],
+   "prima_vista": "2026-12-21"
+  },
+  {
    "id": "Gong|Commercial Account Executive, EMEA|Dublin",
    "azienda": "Gong",
    "titolo": "Commercial Account Executive, EMEA",
@@ -1084,6 +1088,21 @@
     "mercato europeo/internazionale (+1)"
    ],
    "prima_vista": ""
+  },
+  {
+   "id": "Rippling|Channel Account Executive|Dublin, Ireland",
+   "azienda": "Rippling",
+   "titolo": "Channel Account Executive",
+   "luogo": "Dublin, Ireland",
+   "url": "https://ats.rippling.com/rippling/jobs/3fbf53a0-5d9e-48e8-86dc-91e92d30afcd",
+   "descrizione": "",
+   "italiano": false,
+   "altre_lingue": [],
+   "stelle": 2,
+   "motivi": [
+    "Account Executive (+1)"
+   ],
+   "prima_vista": "2026-12-21"
   },
   {
    "id": "Salesforce|Cloud Account Executive - Tableau|Ireland - Dublin",
@@ -1436,21 +1455,6 @@
    "titolo": "Cloud Account Executive",
    "luogo": "Ireland - Dublin",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Cloud-Account-Executive_JR354385",
-   "descrizione": "",
-   "italiano": false,
-   "altre_lingue": [],
-   "stelle": 2,
-   "motivi": [
-    "Account Executive (+1)"
-   ],
-   "prima_vista": ""
-  },
-  {
-   "id": "Cisco|Portfolio Account Executive - Ireland|Dublin + altre sedi (3 Locations)",
-   "azienda": "Cisco",
-   "titolo": "Portfolio Account Executive - Ireland",
-   "luogo": "Dublin + altre sedi (3 Locations)",
-   "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Dublin-Ireland/Portfolio-Account-Executive---Ireland_2028264-1",
    "descrizione": "",
    "italiano": false,
    "altre_lingue": [],
