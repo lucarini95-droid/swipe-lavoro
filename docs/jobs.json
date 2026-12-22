@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-21T22:20+00:00",
- "fonti_lette": 66,
+ "aggiornato": "2026-12-22T13:19+00:00",
+ "fonti_lette": 68,
  "fonti_totali": 83,
  "aziende_lette": [
   "Abnormal Security",
@@ -25,6 +25,7 @@
   "GitLab",
   "Gong",
   "Google",
+  "Guidewire Software",
   "HubSpot",
   "Huntress",
   "IBM",
@@ -40,6 +41,7 @@
   "Okta",
   "OpenAI",
   "Oracle",
+  "PayPal",
   "Payoneer",
   "Pinterest",
   "Pipedrive",
@@ -77,11 +79,9 @@
   "DocuSign: errore lettura (JSONDecodeError)",
   "Etsy: errore lettura (JSONDecodeError)",
   "FIS: errore lettura (JSONDecodeError)",
-  "Guidewire Software: errore lettura (JSONDecodeError)",
   "Hewlett Packard Enterprise: errore lettura (JSONDecodeError)",
   "LetsGetChecked: errore lettura (JSONDecodeError)",
   "Mastercard Tech Hub: errore lettura (JSONDecodeError)",
-  "PayPal: errore lettura (JSONDecodeError)",
   "Proofpoint: errore lettura (JSONDecodeError)",
   "Red Hat: errore lettura (JSONDecodeError)",
   "Sprinklr: errore lettura (JSONDecodeError)",
@@ -568,6 +568,12 @@
    "titolo": "Sales Development Representative (Dutch Fluency)",
    "motivo": "Olandese",
    "url": "https://stripe.com/jobs/search?gh_jid=8414067"
+  },
+  {
+   "azienda": "Tines",
+   "titolo": "Enterprise Account Executive - BeNeLux / RoEMEA",
+   "motivo": "Olandese",
+   "url": "https://job-boards.greenhouse.io/tines/jobs/6301289004"
   },
   {
    "azienda": "Salesforce",
@@ -1090,6 +1096,21 @@
    "prima_vista": ""
   },
   {
+   "id": "Oracle|Sales Development Representative - Oracle Health & Life Sciences|DUBLIN, Ireland",
+   "azienda": "Oracle",
+   "titolo": "Sales Development Representative - Oracle Health & Life Sciences",
+   "luogo": "DUBLIN, Ireland",
+   "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354752",
+   "descrizione": "Our Demand Generation team is growing, and we are looking for multilingual Sales Development Representatives (SDRs) to join us in Dublin.",
+   "italiano": false,
+   "altre_lingue": [],
+   "stelle": 2,
+   "motivi": [
+    "ruolo SDR/BDR (+1)"
+   ],
+   "prima_vista": "2026-12-22"
+  },
+  {
    "id": "Rippling|Channel Account Executive|Dublin, Ireland",
    "azienda": "Rippling",
    "titolo": "Channel Account Executive",
@@ -1214,8 +1235,8 @@
    "azienda": "Fiserv",
    "titolo": "Inside Sales Executive",
    "luogo": "Dublin",
-   "url": "https://careers.fiserv.com/us/en/job/R-10407261",
-   "descrizione": "Join us as an Inside Sales Executive, where you will identify growth opportunities, build trusted client relationships, and help businesses adopt modern payments solutions. Manage the sales process from outreach to deal closure, focusing on measurable client value. Ideal for candidates with strong consultative sales skills and a proactive, solutions-focused approach.",
+   "url": "https://careers.fiserv.com/us/en/job/R-10407270",
+   "descrizione": "Take on the role of Inside Sales Executive and help drive new sales opportunities by building trusted client relationships and guiding businesses through modern payments solutions. Manage the sales process from outreach to deal closure, requiring strong consultative skills and a proactive approach. Ideal for candidates with experience in sales or client-facing roles.",
    "italiano": false,
    "altre_lingue": [],
    "stelle": 2,
