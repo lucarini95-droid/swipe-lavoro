@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-23T12:58+00:00",
- "fonti_lette": 66,
+ "aggiornato": "2026-12-23T20:22+00:00",
+ "fonti_lette": 69,
  "fonti_totali": 83,
  "aziende_lette": [
   "Abnormal Security",
@@ -12,6 +12,7 @@
   "Asana",
   "CarTrawler",
   "Coinbase",
+  "CrowdStrike",
   "Databricks",
   "Datadog",
   "Dropbox",
@@ -49,6 +50,7 @@
   "ServiceNow",
   "Sitecore",
   "Snowflake",
+  "Sprinklr",
   "Squarespace",
   "Stripe",
   "SumUp",
@@ -66,6 +68,7 @@
   "Wayflyer",
   "Wix",
   "Wiz",
+  "Workday",
   "Workhuman",
   "X (ex Twitter)",
   "ZoomInfo"
@@ -73,7 +76,6 @@
  "problemi": [
   "Circle: errore lettura (JSONDecodeError)",
   "Cisco: errore lettura (JSONDecodeError)",
-  "CrowdStrike: errore lettura (JSONDecodeError)",
   "DocuSign: errore lettura (JSONDecodeError)",
   "Etsy: errore lettura (JSONDecodeError)",
   "FIS: errore lettura (JSONDecodeError)",
@@ -84,8 +86,6 @@
   "PayPal: errore lettura (JSONDecodeError)",
   "Proofpoint: errore lettura (JSONDecodeError)",
   "Red Hat: errore lettura (JSONDecodeError)",
-  "Sprinklr: errore lettura (JSONDecodeError)",
-  "Workday: errore lettura (JSONDecodeError)",
   "Workvivo / Zoom: errore lettura (JSONDecodeError)",
   "Zendesk: errore lettura (JSONDecodeError)"
  ],
@@ -243,13 +243,13 @@
    "azienda": "Intercom",
    "titolo": "Account Executive, Commercial (French)",
    "motivo": "Francese",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8213502"
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8505942"
   },
   {
    "azienda": "Intercom",
    "titolo": "Account Executive, Commercial (French)",
    "motivo": "Francese",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8505942"
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8213502"
   },
   {
    "azienda": "Intercom",
@@ -700,12 +700,6 @@
    "titolo": "Account Executive, SMB (DACH)",
    "motivo": "Tedesco",
    "url": "https://stripe.com/jobs/search?gh_jid=8213057"
-  },
-  {
-   "azienda": "Stripe",
-   "titolo": "Account Executive, SMB Grower (DACH)",
-   "motivo": "Tedesco",
-   "url": "https://stripe.com/jobs/search?gh_jid=8286685"
   },
   {
    "azienda": "Vanta",
