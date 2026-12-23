@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-22T20:39+00:00",
- "fonti_lette": 68,
+ "aggiornato": "2026-12-23T12:58+00:00",
+ "fonti_lette": 66,
  "fonti_totali": 83,
  "aziende_lette": [
   "Abnormal Security",
@@ -18,7 +18,6 @@
   "Dun & Bradstreet",
   "Elastic",
   "Ericsson",
-  "FIS",
   "Fenergo",
   "Fiserv",
   "Flipdish",
@@ -44,7 +43,6 @@
   "Payoneer",
   "Pinterest",
   "Pipedrive",
-  "Proofpoint",
   "Qualtrics",
   "Rippling",
   "Salesforce",
@@ -78,11 +76,13 @@
   "CrowdStrike: errore lettura (JSONDecodeError)",
   "DocuSign: errore lettura (JSONDecodeError)",
   "Etsy: errore lettura (JSONDecodeError)",
+  "FIS: errore lettura (JSONDecodeError)",
   "Guidewire Software: errore lettura (JSONDecodeError)",
   "Hewlett Packard Enterprise: errore lettura (JSONDecodeError)",
   "LetsGetChecked: errore lettura (JSONDecodeError)",
   "Mastercard Tech Hub: errore lettura (JSONDecodeError)",
   "PayPal: errore lettura (JSONDecodeError)",
+  "Proofpoint: errore lettura (JSONDecodeError)",
   "Red Hat: errore lettura (JSONDecodeError)",
   "Sprinklr: errore lettura (JSONDecodeError)",
   "Workday: errore lettura (JSONDecodeError)",
@@ -243,13 +243,13 @@
    "azienda": "Intercom",
    "titolo": "Account Executive, Commercial (French)",
    "motivo": "Francese",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8505942"
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8213502"
   },
   {
    "azienda": "Intercom",
    "titolo": "Account Executive, Commercial (French)",
    "motivo": "Francese",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8213502"
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8505942"
   },
   {
    "azienda": "Intercom",
@@ -460,12 +460,6 @@
    "titolo": "Account Executive, Commercial (Dutch)",
    "motivo": "Olandese",
    "url": "https://job-boards.greenhouse.io/intercom/jobs/8412082"
-  },
-  {
-   "azienda": "New Relic",
-   "titolo": "Senior Account Executive - Dutch Speaking",
-   "motivo": "Olandese",
-   "url": "https://job-boards.greenhouse.io/newrelic/jobs/5440858008"
   },
   {
    "azienda": "Notion",
@@ -890,22 +884,6 @@
  ],
  "offerte": [
   {
-   "id": "Microsoft|Digital Account Executive - Italian Speaking|Ireland, Dublin, Dublin; Spain, Barcelona, Barcelona",
-   "azienda": "Microsoft",
-   "titolo": "Digital Account Executive - Italian Speaking",
-   "luogo": "Ireland, Dublin, Dublin; Spain, Barcelona, Barcelona",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557131832",
-   "descrizione": "",
-   "italiano": true,
-   "altre_lingue": [],
-   "stelle": 5,
-   "motivi": [
-    "italiano nel titolo (+3)",
-    "Account Executive (+1)"
-   ],
-   "prima_vista": "2026-12-16"
-  },
-  {
    "id": "Intercom|Account Executive, Commercial (Italian)|Dublin, Ireland",
    "azienda": "Intercom",
    "titolo": "Account Executive, Commercial (Italian)",
@@ -1048,6 +1026,21 @@
     "mercato europeo/internazionale (+1)"
    ],
    "prima_vista": ""
+  },
+  {
+   "id": "Rippling|Account Executive, Data Cloud & AI (Mid Market)|Dublin, Ireland",
+   "azienda": "Rippling",
+   "titolo": "Account Executive, Data Cloud & AI (Mid Market)",
+   "luogo": "Dublin, Ireland",
+   "url": "https://ats.rippling.com/rippling/jobs/18532b83-2230-43c5-bca7-8854e5c8d1e5",
+   "descrizione": "",
+   "italiano": false,
+   "altre_lingue": [],
+   "stelle": 2,
+   "motivi": [
+    "Account Executive (+1)"
+   ],
+   "prima_vista": "2026-12-23"
   },
   {
    "id": "Oracle|Sales Development Representative - Oracle Health & Life Sciences|DUBLIN, Ireland",
@@ -1438,6 +1431,19 @@
     "Account Executive (+1)"
    ],
    "prima_vista": ""
+  },
+  {
+   "id": "Twilio|Digital Sales Representative|Remote - UK, Spain, Ireland",
+   "azienda": "Twilio",
+   "titolo": "Digital Sales Representative",
+   "luogo": "Remote - UK, Spain, Ireland",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8506509",
+   "descrizione": "Who we are \nAt Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences.\nOur dedication to remote-first work, and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.\n.\nHiring and how we work\nWe use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions! \nAlso, while we are a remote-first company, you may be asked to report in person…",
+   "italiano": false,
+   "altre_lingue": [],
+   "stelle": 1,
+   "motivi": [],
+   "prima_vista": "2026-12-23"
   },
   {
    "id": "Oracle|Senior Account Executive – Fusion Applications, Life Sciences|Ireland",
