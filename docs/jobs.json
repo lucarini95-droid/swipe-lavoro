@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-23T20:22+00:00",
- "fonti_lette": 69,
+ "aggiornato": "2026-12-24T13:04+00:00",
+ "fonti_lette": 68,
  "fonti_totali": 83,
  "aziende_lette": [
   "Abnormal Security",
@@ -12,13 +12,13 @@
   "Asana",
   "CarTrawler",
   "Coinbase",
-  "CrowdStrike",
   "Databricks",
   "Datadog",
   "Dropbox",
   "Dun & Bradstreet",
   "Elastic",
   "Ericsson",
+  "Etsy",
   "Fenergo",
   "Fiserv",
   "Flipdish",
@@ -68,7 +68,6 @@
   "Wayflyer",
   "Wix",
   "Wiz",
-  "Workday",
   "Workhuman",
   "X (ex Twitter)",
   "ZoomInfo"
@@ -76,16 +75,17 @@
  "problemi": [
   "Circle: errore lettura (JSONDecodeError)",
   "Cisco: errore lettura (JSONDecodeError)",
+  "CrowdStrike: errore lettura (JSONDecodeError)",
   "DocuSign: errore lettura (JSONDecodeError)",
-  "Etsy: errore lettura (JSONDecodeError)",
   "FIS: errore lettura (JSONDecodeError)",
   "Guidewire Software: errore lettura (JSONDecodeError)",
   "Hewlett Packard Enterprise: errore lettura (JSONDecodeError)",
-  "LetsGetChecked: errore lettura (JSONDecodeError)",
+  "LetsGetChecked: errore lettura (ValueError)",
   "Mastercard Tech Hub: errore lettura (JSONDecodeError)",
   "PayPal: errore lettura (JSONDecodeError)",
   "Proofpoint: errore lettura (JSONDecodeError)",
   "Red Hat: errore lettura (JSONDecodeError)",
+  "Workday: errore lettura (JSONDecodeError)",
   "Workvivo / Zoom: errore lettura (JSONDecodeError)",
   "Zendesk: errore lettura (JSONDecodeError)"
  ],
@@ -243,13 +243,13 @@
    "azienda": "Intercom",
    "titolo": "Account Executive, Commercial (French)",
    "motivo": "Francese",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8505942"
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8213502"
   },
   {
    "azienda": "Intercom",
    "titolo": "Account Executive, Commercial (French)",
    "motivo": "Francese",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8213502"
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8505942"
   },
   {
    "azienda": "Intercom",
@@ -726,12 +726,6 @@
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8405815"
   },
   {
-   "azienda": "Datadog",
-   "titolo": "Sales Development Representative (Africa)",
-   "motivo": "mercato Africa",
-   "url": "https://careers.datadoghq.com/detail/8484550/?gh_jid=8484550"
-  },
-  {
    "azienda": "Salesforce",
    "titolo": "Business Development Representative - South African Market",
    "motivo": "mercato Africa",
@@ -1176,8 +1170,8 @@
    "azienda": "Fiserv",
    "titolo": "Inside Sales Executive",
    "luogo": "Dublin",
-   "url": "https://careers.fiserv.com/us/en/job/R-10407261",
-   "descrizione": "Join us as an Inside Sales Executive, where you will identify growth opportunities, build trusted client relationships, and help businesses adopt modern payments solutions. Manage the sales process from outreach to deal closure, focusing on measurable client value. Ideal for candidates with strong consultative sales skills and a proactive, solutions-focused approach.",
+   "url": "https://careers.fiserv.com/us/en/job/R-10407270",
+   "descrizione": "Take on the role of Inside Sales Executive and help drive new sales opportunities by building trusted client relationships and guiding businesses through modern payments solutions. Manage the sales process from outreach to deal closure, requiring strong consultative skills and a proactive approach. Ideal for candidates with experience in sales or client-facing roles.",
    "italiano": false,
    "altre_lingue": [],
    "stelle": 2,
