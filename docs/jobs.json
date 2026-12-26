@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-25T20:22+00:00",
- "fonti_lette": 68,
+ "aggiornato": "2026-12-26T12:16+00:00",
+ "fonti_lette": 78,
  "fonti_totali": 83,
  "aziende_lette": [
   "Abnormal Security",
@@ -13,12 +13,14 @@
   "CarTrawler",
   "Circle",
   "Coinbase",
+  "CrowdStrike",
   "Databricks",
   "Datadog",
   "Dropbox",
   "Dun & Bradstreet",
   "Elastic",
   "Ericsson",
+  "FIS",
   "Fenergo",
   "Fiserv",
   "Flipdish",
@@ -26,6 +28,8 @@
   "GitLab",
   "Gong",
   "Google",
+  "Guidewire Software",
+  "Hewlett Packard Enterprise",
   "HubSpot",
   "Huntress",
   "IBM",
@@ -33,6 +37,7 @@
   "Klaviyo",
   "LearnUpon",
   "Lightspeed",
+  "Mastercard Tech Hub",
   "Mews",
   "Microsoft",
   "MongoDB",
@@ -41,9 +46,11 @@
   "Okta",
   "OpenAI",
   "Oracle",
+  "PayPal",
   "Payoneer",
   "Pinterest",
   "Pipedrive",
+  "Proofpoint",
   "Qualtrics",
   "Rippling",
   "Salesforce",
@@ -68,26 +75,19 @@
   "Wayflyer",
   "Wix",
   "Wiz",
+  "Workday",
   "Workhuman",
+  "Workvivo / Zoom",
   "X (ex Twitter)",
+  "Zendesk",
   "ZoomInfo"
  ],
  "problemi": [
   "Cisco: errore lettura (JSONDecodeError)",
-  "CrowdStrike: errore lettura (JSONDecodeError)",
   "DocuSign: errore lettura (JSONDecodeError)",
   "Etsy: errore lettura (JSONDecodeError)",
-  "FIS: errore lettura (JSONDecodeError)",
-  "Guidewire Software: errore lettura (JSONDecodeError)",
-  "Hewlett Packard Enterprise: errore lettura (JSONDecodeError)",
-  "LetsGetChecked: errore lettura (ValueError)",
-  "Mastercard Tech Hub: errore lettura (JSONDecodeError)",
-  "PayPal: errore lettura (JSONDecodeError)",
-  "Proofpoint: errore lettura (JSONDecodeError)",
-  "Red Hat: errore lettura (JSONDecodeError)",
-  "Workday: errore lettura (JSONDecodeError)",
-  "Workvivo / Zoom: errore lettura (JSONDecodeError)",
-  "Zendesk: errore lettura (JSONDecodeError)"
+  "LetsGetChecked: errore lettura (JSONDecodeError)",
+  "Red Hat: errore lettura (JSONDecodeError)"
  ],
  "pesi": {
   "base": 1,
@@ -118,6 +118,12 @@
    "titolo": "Account Executive, Global - MENA",
    "motivo": "Arabo",
    "url": "https://ats.rippling.com/rippling/jobs/ca31b1fb-4c3a-4b06-ac01-3cc320dc456f"
+  },
+  {
+   "azienda": "Zendesk",
+   "titolo": "Commercial Account Executive UAE - Arabic Speaking",
+   "motivo": "Arabo",
+   "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Dublin-Ireland/Commercial-Account-Executive-UAE---Arabic-Speaking_R35998"
   },
   {
    "azienda": "Salesforce",
@@ -226,6 +232,12 @@
    "titolo": "New Business Account Executive (Hebrew speaker)",
    "motivo": "Ebraico",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8394776"
+  },
+  {
+   "azienda": "Zendesk",
+   "titolo": "Senior SMB Account Executive - Hebrew Speaker",
+   "motivo": "Ebraico",
+   "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Dublin-Ireland/Senior-SMB-Account-Executive_R36160"
   },
   {
    "azienda": "Datadog",
@@ -444,6 +456,12 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8419418"
   },
   {
+   "azienda": "Zendesk",
+   "titolo": "SMB Account Executive (New Business) - Nordics",
+   "motivo": "Nordiche",
+   "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Dublin-Ireland/New-Business-Account-Executive_R35943"
+  },
+  {
    "azienda": "Google",
    "titolo": "Account Executive, Mid-Market Sales, Google Customer Solutions, Belgian Market (English, Dutch)",
    "motivo": "Olandese",
@@ -630,12 +648,6 @@
    "url": "https://job-boards.greenhouse.io/intercom/jobs/8487195"
   },
   {
-   "azienda": "Klaviyo",
-   "titolo": "Outbound Business Development Representative - DACH Enterprise",
-   "motivo": "Tedesco",
-   "url": "https://www.klaviyo.com/careers/jobs/8222559003?gh_jid=8222559003"
-  },
-  {
    "azienda": "MongoDB",
    "titolo": "Account Development Representative, German Speaking",
    "motivo": "Tedesco",
@@ -708,6 +720,12 @@
    "url": "https://jobs.ashbyhq.com/vanta/cb338edc-a332-4f01-ab3f-b3e45ade44ba"
   },
   {
+   "azienda": "Zendesk",
+   "titolo": "Senior SMB Account Executive - German Speaking",
+   "motivo": "Tedesco",
+   "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Remote-Germany/Senior-SMB-Account-Executive_R35742"
+  },
+  {
    "azienda": "Anthropic",
    "titolo": "Business Development Representative",
    "motivo": "Tedesco (nel testo)",
@@ -724,6 +742,12 @@
    "titolo": "Business Development Representative - South African Market",
    "motivo": "mercato Africa",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Business-Development-Representative---African-Market--Any-African-language-Speakers-_JR345317"
+  },
+  {
+   "azienda": "Zendesk",
+   "titolo": "Commercial Account Executive - South Africa",
+   "motivo": "mercato Africa",
+   "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Dublin-Ireland/Commercial-Account-Executive---South-Africa_R35999"
   },
   {
    "azienda": "Gong",
@@ -962,6 +986,23 @@
    "prima_vista": "2026-11-06"
   },
   {
+   "id": "Zendesk|Senior SMB Account Executive - Italian Speaker|Dublin + altre sedi (2 Locations)",
+   "azienda": "Zendesk",
+   "titolo": "Senior SMB Account Executive - Italian Speaker",
+   "luogo": "Dublin + altre sedi (2 Locations)",
+   "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Dublin-Ireland/Senior-SMB-Account-Executive---Italian-Speaker_R36161",
+   "descrizione": "",
+   "italiano": true,
+   "altre_lingue": [],
+   "stelle": 4,
+   "motivi": [
+    "italiano nel titolo (+3)",
+    "Account Executive (+1)",
+    "AE senior/enterprise (-1)"
+   ],
+   "prima_vista": ""
+  },
+  {
    "id": "Google|Account Executive, New Business Sales, Northern Europe (Multiple Languages)|Dublin, Ireland",
    "azienda": "Google",
    "titolo": "Account Executive, New Business Sales, Northern Europe (Multiple Languages)",
@@ -1164,8 +1205,8 @@
    "azienda": "Fiserv",
    "titolo": "Inside Sales Executive",
    "luogo": "Dublin",
-   "url": "https://careers.fiserv.com/us/en/job/R-10407261",
-   "descrizione": "Join us as an Inside Sales Executive, where you will identify growth opportunities, build trusted client relationships, and help businesses adopt modern payments solutions. Manage the sales process from outreach to deal closure, focusing on measurable client value. Ideal for candidates with strong consultative sales skills and a proactive, solutions-focused approach.",
+   "url": "https://careers.fiserv.com/us/en/job/R-10407270",
+   "descrizione": "Take on the role of Inside Sales Executive and help drive new sales opportunities by building trusted client relationships and guiding businesses through modern payments solutions. Manage the sales process from outreach to deal closure, requiring strong consultative skills and a proactive approach. Ideal for candidates with experience in sales or client-facing roles.",
    "italiano": false,
    "altre_lingue": [],
    "stelle": 2,
@@ -1415,6 +1456,23 @@
    "prima_vista": ""
   },
   {
+   "id": "Zendesk|Enterprise Account Executive, Southeastern Europe|Dublin + altre sedi (5 Locations)",
+   "azienda": "Zendesk",
+   "titolo": "Enterprise Account Executive, Southeastern Europe",
+   "luogo": "Dublin + altre sedi (5 Locations)",
+   "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Berlin-Germany/Enterprise-Account-Executive--Southeastern-Europe_R36227",
+   "descrizione": "",
+   "italiano": false,
+   "altre_lingue": [],
+   "stelle": 2,
+   "motivi": [
+    "Account Executive (+1)",
+    "AE senior/enterprise (-1)",
+    "mercato europeo/internazionale (+1)"
+   ],
+   "prima_vista": ""
+  },
+  {
    "id": "Twilio|Digital Sales Representative|Remote - UK, Spain, Ireland",
    "azienda": "Twilio",
    "titolo": "Digital Sales Representative",
@@ -1497,6 +1555,22 @@
    "titolo": "Senior SMB Account Executive - Core Platform - Central Market",
    "luogo": "Ireland - Dublin",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Senior-SMB-Account-Executive---Core-Platform---Central-Market_JR369803-3",
+   "descrizione": "",
+   "italiano": false,
+   "altre_lingue": [],
+   "stelle": 1,
+   "motivi": [
+    "Account Executive (+1)",
+    "AE senior/enterprise (-1)"
+   ],
+   "prima_vista": ""
+  },
+  {
+   "id": "Zendesk|Senior Commercial Account Executive|Dublin + altre sedi (2 Locations)",
+   "azienda": "Zendesk",
+   "titolo": "Senior Commercial Account Executive",
+   "luogo": "Dublin + altre sedi (2 Locations)",
+   "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/London-United-Kingdom/Senior-Commercial-Account-Executive_R35644",
    "descrizione": "",
    "italiano": false,
    "altre_lingue": [],
