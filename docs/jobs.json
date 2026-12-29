@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-29T14:23+00:00",
- "fonti_lette": 71,
+ "aggiornato": "2026-12-29T21:41+00:00",
+ "fonti_lette": 73,
  "fonti_totali": 83,
  "aziende_lette": [
   "Abnormal Security",
@@ -11,6 +11,7 @@
   "Anthropic",
   "Asana",
   "CarTrawler",
+  "Circle",
   "Coinbase",
   "Databricks",
   "Datadog",
@@ -18,7 +19,7 @@
   "Dun & Bradstreet",
   "Elastic",
   "Ericsson",
-  "Etsy",
+  "FIS",
   "Fenergo",
   "Fiserv",
   "Flipdish",
@@ -26,7 +27,6 @@
   "GitLab",
   "Gong",
   "Google",
-  "Hewlett Packard Enterprise",
   "HubSpot",
   "Huntress",
   "IBM",
@@ -34,6 +34,7 @@
   "Klaviyo",
   "LearnUpon",
   "Lightspeed",
+  "Mastercard Tech Hub",
   "Mews",
   "Microsoft",
   "MongoDB",
@@ -54,6 +55,7 @@
   "ServiceNow",
   "Sitecore",
   "Snowflake",
+  "Sprinklr",
   "Squarespace",
   "Stripe",
   "SumUp",
@@ -76,15 +78,13 @@
   "ZoomInfo"
  ],
  "problemi": [
-  "Circle: errore lettura (JSONDecodeError)",
   "Cisco: errore lettura (JSONDecodeError)",
   "CrowdStrike: errore lettura (JSONDecodeError)",
   "DocuSign: errore lettura (JSONDecodeError)",
-  "FIS: errore lettura (JSONDecodeError)",
+  "Etsy: errore lettura (JSONDecodeError)",
   "Guidewire Software: errore lettura (JSONDecodeError)",
+  "Hewlett Packard Enterprise: errore lettura (JSONDecodeError)",
   "LetsGetChecked: errore lettura (ValueError)",
-  "Mastercard Tech Hub: errore lettura (JSONDecodeError)",
-  "Sprinklr: errore lettura (JSONDecodeError)",
   "Workday: errore lettura (JSONDecodeError)",
   "Workvivo / Zoom: errore lettura (JSONDecodeError)",
   "Zendesk: errore lettura (JSONDecodeError)"
@@ -237,13 +237,13 @@
    "azienda": "Intercom",
    "titolo": "Account Executive, Commercial (French)",
    "motivo": "Francese",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8213502"
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8505942"
   },
   {
    "azienda": "Intercom",
    "titolo": "Account Executive, Commercial (French)",
    "motivo": "Francese",
-   "url": "https://job-boards.greenhouse.io/intercom/jobs/8505942"
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8213502"
   },
   {
    "azienda": "Intercom",
@@ -1004,6 +1004,21 @@
    "prima_vista": ""
   },
   {
+   "id": "Salesforce|Fin Account Executive|Ireland - Dublin",
+   "azienda": "Salesforce",
+   "titolo": "Fin Account Executive",
+   "luogo": "Ireland - Dublin",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Fin-Account-Executive_JR373905-1",
+   "descrizione": "",
+   "italiano": false,
+   "altre_lingue": [],
+   "stelle": 2,
+   "motivi": [
+    "Account Executive (+1)"
+   ],
+   "prima_vista": "2026-12-29"
+  },
+  {
    "id": "Rippling|Account Executive, Data Cloud & AI (Mid Market)|Dublin, Ireland",
    "azienda": "Rippling",
    "titolo": "Account Executive, Data Cloud & AI (Mid Market)",
@@ -1158,8 +1173,8 @@
    "azienda": "Fiserv",
    "titolo": "Inside Sales Executive",
    "luogo": "Dublin",
-   "url": "https://careers.fiserv.com/us/en/job/R-10407261",
-   "descrizione": "Join us as an Inside Sales Executive, where you will identify growth opportunities, build trusted client relationships, and help businesses adopt modern payments solutions. Manage the sales process from outreach to deal closure, focusing on measurable client value. Ideal for candidates with strong consultative sales skills and a proactive, solutions-focused approach.",
+   "url": "https://careers.fiserv.com/us/en/job/R-10407270",
+   "descrizione": "Take on the role of Inside Sales Executive and help drive new sales opportunities by building trusted client relationships and guiding businesses through modern payments solutions. Manage the sales process from outreach to deal closure, requiring strong consultative skills and a proactive approach. Ideal for candidates with experience in sales or client-facing roles.",
    "italiano": false,
    "altre_lingue": [],
    "stelle": 2,
