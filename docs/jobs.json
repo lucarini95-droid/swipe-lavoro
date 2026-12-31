@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-12-30T21:00+00:00",
- "fonti_lette": 69,
+ "aggiornato": "2026-12-31T13:46+00:00",
+ "fonti_lette": 67,
  "fonti_totali": 83,
  "aziende_lette": [
   "Abnormal Security",
@@ -11,7 +11,6 @@
   "Anthropic",
   "Asana",
   "CarTrawler",
-  "Circle",
   "Coinbase",
   "Databricks",
   "Datadog",
@@ -19,6 +18,7 @@
   "Dun & Bradstreet",
   "Elastic",
   "Ericsson",
+  "Etsy",
   "Fenergo",
   "Fiserv",
   "Flipdish",
@@ -41,7 +41,6 @@
   "Okta",
   "OpenAI",
   "Oracle",
-  "PayPal",
   "Payoneer",
   "Pinterest",
   "Pipedrive",
@@ -51,7 +50,6 @@
   "ServiceNow",
   "Sitecore",
   "Snowflake",
-  "Sprinklr",
   "Squarespace",
   "Stripe",
   "SumUp",
@@ -74,17 +72,19 @@
   "ZoomInfo"
  ],
  "problemi": [
+  "Circle: errore lettura (JSONDecodeError)",
   "Cisco: errore lettura (JSONDecodeError)",
   "CrowdStrike: errore lettura (JSONDecodeError)",
   "DocuSign: errore lettura (JSONDecodeError)",
-  "Etsy: errore lettura (JSONDecodeError)",
   "FIS: errore lettura (JSONDecodeError)",
   "Guidewire Software: errore lettura (JSONDecodeError)",
   "Hewlett Packard Enterprise: errore lettura (JSONDecodeError)",
   "LetsGetChecked: errore lettura (JSONDecodeError)",
   "Mastercard Tech Hub: errore lettura (JSONDecodeError)",
+  "PayPal: errore lettura (JSONDecodeError)",
   "Proofpoint: errore lettura (JSONDecodeError)",
   "Red Hat: errore lettura (JSONDecodeError)",
+  "Sprinklr: errore lettura (JSONDecodeError)",
   "Workday: errore lettura (JSONDecodeError)",
   "Workvivo / Zoom: errore lettura (JSONDecodeError)",
   "Zendesk: errore lettura (JSONDecodeError)"
@@ -1004,21 +1004,6 @@
    "prima_vista": ""
   },
   {
-   "id": "Salesforce|Fin Account Executive|Ireland - Dublin",
-   "azienda": "Salesforce",
-   "titolo": "Fin Account Executive",
-   "luogo": "Ireland - Dublin",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Fin-Account-Executive_JR373905-1",
-   "descrizione": "",
-   "italiano": false,
-   "altre_lingue": [],
-   "stelle": 2,
-   "motivi": [
-    "Account Executive (+1)"
-   ],
-   "prima_vista": "2026-12-29"
-  },
-  {
    "id": "Rippling|Account Executive, Data Cloud & AI (Mid Market)|Dublin, Ireland",
    "azienda": "Rippling",
    "titolo": "Account Executive, Data Cloud & AI (Mid Market)",
@@ -1032,21 +1017,6 @@
     "Account Executive (+1)"
    ],
    "prima_vista": "2026-12-23"
-  },
-  {
-   "id": "Oracle|Sales Development Representative - Oracle Health & Life Sciences|DUBLIN, Ireland",
-   "azienda": "Oracle",
-   "titolo": "Sales Development Representative - Oracle Health & Life Sciences",
-   "luogo": "DUBLIN, Ireland",
-   "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/354752",
-   "descrizione": "Our Demand Generation team is growing, and we are looking for multilingual Sales Development Representatives (SDRs) to join us in Dublin.",
-   "italiano": false,
-   "altre_lingue": [],
-   "stelle": 2,
-   "motivi": [
-    "ruolo SDR/BDR (+1)"
-   ],
-   "prima_vista": "2026-12-22"
   },
   {
    "id": "Rippling|Channel Account Executive|Dublin, Ireland",
