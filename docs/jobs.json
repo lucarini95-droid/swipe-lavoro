@@ -1,6 +1,6 @@
 {
- "aggiornato": "2027-01-01T21:32+00:00",
- "fonti_lette": 67,
+ "aggiornato": "2027-01-02T12:54+00:00",
+ "fonti_lette": 66,
  "fonti_totali": 83,
  "aziende_lette": [
   "Abnormal Security",
@@ -11,7 +11,6 @@
   "Anthropic",
   "Asana",
   "CarTrawler",
-  "Cisco",
   "Coinbase",
   "Databricks",
   "Datadog",
@@ -73,6 +72,7 @@
  ],
  "problemi": [
   "Circle: errore lettura (JSONDecodeError)",
+  "Cisco: errore lettura (JSONDecodeError)",
   "CrowdStrike: errore lettura (JSONDecodeError)",
   "DocuSign: errore lettura (JSONDecodeError)",
   "Etsy: errore lettura (JSONDecodeError)",
@@ -355,6 +355,12 @@
   },
   {
    "azienda": "Datadog",
+   "titolo": "Commercial Account Executive UKI/Nordics",
+   "motivo": "Nordiche",
+   "url": "https://careers.datadoghq.com/detail/6427176/?gh_jid=6427176"
+  },
+  {
+   "azienda": "Datadog",
    "titolo": "Mid-Market Account Executive - Nordics",
    "motivo": "Nordiche",
    "url": "https://careers.datadoghq.com/detail/8334261/?gh_jid=8334261"
@@ -607,9 +613,21 @@
   },
   {
    "azienda": "Datadog",
+   "titolo": "Commercial Account Executive (DACH)",
+   "motivo": "Tedesco",
+   "url": "https://careers.datadoghq.com/detail/5283132/?gh_jid=5283132"
+  },
+  {
+   "azienda": "Datadog",
    "titolo": "Mid-Market Account Executive (DACH)",
    "motivo": "Tedesco",
    "url": "https://careers.datadoghq.com/detail/7476847/?gh_jid=7476847"
+  },
+  {
+   "azienda": "Datadog",
+   "titolo": "Senior Commercial Account Executive (DACH)",
+   "motivo": "Tedesco",
+   "url": "https://careers.datadoghq.com/detail/8378413/?gh_jid=8378413"
   },
   {
    "azienda": "Gong",
@@ -718,6 +736,12 @@
    "titolo": "Business Development Representative - South African Market",
    "motivo": "mercato Africa",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Business-Development-Representative---African-Market--Any-African-language-Speakers-_JR345317"
+  },
+  {
+   "azienda": "Datadog",
+   "titolo": "Senior Commercial Account Executive (UKI)",
+   "motivo": "mercato UK/Irlanda",
+   "url": "https://careers.datadoghq.com/detail/8336757/?gh_jid=8336757"
   },
   {
    "azienda": "Gong",
@@ -1143,8 +1167,8 @@
    "azienda": "Fiserv",
    "titolo": "Inside Sales Executive",
    "luogo": "Dublin",
-   "url": "https://careers.fiserv.com/us/en/job/R-10407270",
-   "descrizione": "Take on the role of Inside Sales Executive and help drive new sales opportunities by building trusted client relationships and guiding businesses through modern payments solutions. Manage the sales process from outreach to deal closure, requiring strong consultative skills and a proactive approach. Ideal for candidates with experience in sales or client-facing roles.",
+   "url": "https://careers.fiserv.com/us/en/job/R-10407261",
+   "descrizione": "Join us as an Inside Sales Executive, where you will identify growth opportunities, build trusted client relationships, and help businesses adopt modern payments solutions. Manage the sales process from outreach to deal closure, focusing on measurable client value. Ideal for candidates with strong consultative sales skills and a proactive, solutions-focused approach.",
    "italiano": false,
    "altre_lingue": [],
    "stelle": 2,
@@ -1384,21 +1408,6 @@
    "titolo": "Cloud Account Executive",
    "luogo": "Ireland - Dublin",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Cloud-Account-Executive_JR354385",
-   "descrizione": "",
-   "italiano": false,
-   "altre_lingue": [],
-   "stelle": 2,
-   "motivi": [
-    "Account Executive (+1)"
-   ],
-   "prima_vista": ""
-  },
-  {
-   "id": "Cisco|Portfolio Account Executive - Ireland|Dublin + altre sedi (3 Locations)",
-   "azienda": "Cisco",
-   "titolo": "Portfolio Account Executive - Ireland",
-   "luogo": "Dublin + altre sedi (3 Locations)",
-   "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Dublin-Ireland/Portfolio-Account-Executive---Ireland_2028264-1",
    "descrizione": "",
    "italiano": false,
    "altre_lingue": [],
